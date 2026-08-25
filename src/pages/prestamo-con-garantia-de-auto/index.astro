@@ -335,11 +335,23 @@ const schema = [
   }
   .hero-background {
     position: absolute;
-    inset: 0;
-    width: 100%;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+    width: min(100%, 1920px);
     height: 100%;
     object-fit: cover;
     object-position: center right;
+  }
+  @media (min-width: 1921px) {
+    .page-hero {
+      background-image: url('/assets/images/prestamo-garantia-auto-hero.webp');
+      background-repeat: no-repeat;
+      background-position: right center;
+      background-size: 1920px auto;
+    }
+    .hero-background { display: none; }
   }
   .hero-inner {
     position: relative;

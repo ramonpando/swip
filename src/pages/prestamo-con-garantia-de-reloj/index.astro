@@ -374,12 +374,8 @@ const schema = [
   .watch-hero {
     position: relative;
     width: 100%;
-    min-height: 760px;
-    max-width: 1440px;
-    margin: 0 auto;
+    min-height: 680px;
     overflow: hidden;
-    border-left: 1px solid var(--line);
-    border-right: 1px solid var(--line);
     border-bottom: 1px solid var(--line);
     background: #070707;
   }
@@ -401,9 +397,11 @@ const schema = [
 
   .watch-hero__background {
     position: absolute;
-    inset: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
     z-index: 0;
-    width: 100%;
+    width: min(100%, 1776px);
     height: 100%;
     object-fit: cover;
     object-position: center right;
@@ -412,11 +410,13 @@ const schema = [
   .watch-hero__copy {
     position: relative;
     z-index: 2;
+    box-sizing: border-box;
     width: 100%;
-    max-width: 810px;
+    max-width: 1280px;
+    margin: 0 auto;
     min-width: 0;
-    min-height: 760px;
-    padding: 112px 72px 96px;
+    min-height: 680px;
+    padding: 88px 64px 76px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -509,7 +509,7 @@ const schema = [
   }
 
   .signal-bar {
-    max-width: 1440px;
+    max-width: 1280px;
     margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -519,8 +519,8 @@ const schema = [
   }
 
   .signal-bar div {
-    min-height: 116px;
-    padding: 26px 30px;
+    min-height: 96px;
+    padding: 22px 26px;
     border-right: 1px solid var(--line);
   }
 
@@ -768,7 +768,7 @@ const schema = [
   }
 
   @media (max-width: 1024px) {
-    .watch-hero__copy { padding: 88px 48px 70px; }
+    .watch-hero__copy { padding: 78px 48px 66px; }
     .watch-hero::after {
       background: linear-gradient(
         90deg,
@@ -788,14 +788,14 @@ const schema = [
 
   @media (max-width: 700px) {
     main { padding-top: 61px; }
-    .watch-hero { min-height: 760px; }
+    .watch-hero { min-height: auto; }
     .watch-hero::after {
       background:
         linear-gradient(180deg, rgba(4, 4, 4, 0.5) 0%, rgba(4, 4, 4, 0.78) 74%, rgba(4, 4, 4, 0.94) 100%),
         linear-gradient(90deg, rgba(4, 4, 4, 0.62) 0%, rgba(4, 4, 4, 0.14) 100%);
     }
     .watch-hero__background { object-position: 69% center; }
-    .watch-hero__copy { min-height: 760px; padding: 66px 24px 58px; }
+    .watch-hero__copy { min-height: calc(100svh - 61px); padding: 60px 24px 52px; }
     .watch-hero h1 { font-size: clamp(46px, 14vw, 66px); }
     .hero-body { font-size: 15px; }
     .hero-actions { flex-direction: column; }

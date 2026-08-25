@@ -408,7 +408,7 @@ const schema = [
     background: linear-gradient(90deg, rgba(4,6,6,0.98) 0%, rgba(4,6,6,0.86) 38%, rgba(4,6,6,0.22) 64%, rgba(4,6,6,0) 100%);
     pointer-events: none;
   }
-  .hero-background { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center right; }
+  .hero-background { position: absolute; top: 0; right: 0; bottom: 0; z-index: 0; width: min(100%, 1916px); height: 100%; object-fit: cover; object-position: center right; }
   .hero-inner { position: relative; z-index: 2; display: flex; box-sizing: border-box; width: 100%; min-height: 620px; max-width: 1280px; margin: 0 auto; padding: 96px 64px 80px; flex-direction: column; align-items: flex-start; justify-content: center; }
   .eyebrow { font-size: 9px; letter-spacing: 0.42em; color: rgba(168,168,168,0.74); text-transform: uppercase; margin-bottom: 28px; }
   .hero-title { width: 100%; font-size: clamp(44px, 5.2vw, 76px); font-weight: 300; color: var(--white); letter-spacing: -0.03em; line-height: 0.95; margin-bottom: 24px; }

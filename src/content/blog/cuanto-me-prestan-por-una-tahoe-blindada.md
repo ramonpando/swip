@@ -2,6 +2,7 @@
 title: "¿Cuánto me prestan por una Tahoe blindada?"
 description: "Por una Tahoe blindada nivel III en buenas condiciones, SWIP puede ofrecer entre $600,000 y $1,200,000 MXN. El monto exacto depende del año, versión, nivel de blindaje y condición. La valuación reconoce el blindaje como componente de valor separado."
 date: "2026-05-13"
+updatedDate: "2026-08-25"
 category: "Autos Blindados"
 slug: "cuanto-me-prestan-por-una-tahoe-blindada"
 draft: false
@@ -45,9 +46,9 @@ El valuador de SWIP evalúa dos componentes por separado:
 
 ### El blindaje
 
-- **Nivel NIJ**: la diferencia entre un blindaje NIJ II y uno NIJ III puede ser de $200,000–$300,000 MXN en el valor del componente.
-- **Armadora certificada**: Solsegu, Epel y equivalentes tienen mayor valor de mercado. La armadora importa tanto como el nivel.
-- **Antigüedad del blindaje**: el material balístico tiene vida útil recomendada. Blindaje reciente vale más que uno de más de 10 años.
+- **Nivel documentado**: se interpreta junto con el estándar y el alcance de la instalación; no implica una cantidad fija adicional.
+- **Empresa instaladora**: la trazabilidad y la documentación ayudan a verificar el trabajo.
+- **Antigüedad del blindaje**: se revisa junto con vidrios, sellos, puertas, suspensión y evidencia de mantenimiento.
 - **Documentación**: la certificación del nivel y la armadora es el documento clave. Sin ella, el valuador estima con mayor margen de conservadurismo.
 
 Revisa [cómo se valúa un auto blindado](/blog/como-se-valua-un-auto-blindado/) y [cuánto me prestan por un auto blindado](/blog/cuanto-me-prestan-por-un-auto-blindado/) para entender los factores completos.

@@ -4,7 +4,7 @@ description: "Consulta cuánto puedes obtener por una Cadillac Escalade estánda
 seoTitle: "Cadillac Escalade Blindada: ¿Cuánto te Prestan?"
 seoDescription: "Consulta cuánto te prestan por una Cadillac Escalade estándar o blindada: rangos de $500 mil a $1.8 millones según año, versión y blindaje."
 date: "2026-05-13"
-updatedDate: "2026-08-07"
+updatedDate: "2026-08-25"
 category: "Autos Blindados"
 slug: "cuanto-me-prestan-por-una-escalade-blindada"
 draft: false
@@ -63,9 +63,9 @@ Para operaciones donde el monto máximo es prioritario, el ESV puede generar nú
 
 ### El blindaje
 
-- **Nivel NIJ III vs. IV**: para una Escalade, el NIJ IV agrega valor significativo adicional. Un blindaje NIJ IV en una Escalade puede representar $600,000–$900,000 MXN sobre el valor base.
-- **Armadora**: Solsegu, Epel y equivalentes. Para una Escalade, la armadora tiene mayor impacto en el valor que para vehículos de menor precio base.
-- **Estado y año del blindaje**: blindaje de menos de 5 años en buen estado conserva la mayor parte de su valor. El valuador considera la antigüedad y el estado al revisar el activo.
+- **Nivel documentado**: se interpreta con el estándar y el alcance de la instalación; no equivale a una cantidad adicional fija.
+- **Empresa instaladora**: se revisan trazabilidad, documentación y posibilidad de verificar el trabajo.
+- **Estado y año del blindaje**: la antigüedad se analiza junto con vidrios, sellos, puertas, suspensión y evidencia de mantenimiento.
 
 Para ver los factores de valuación completos: [cómo se valúa un auto blindado](/blog/como-se-valua-un-auto-blindado/) y [cuánto me prestan por un auto blindado](/blog/cuanto-me-prestan-por-un-auto-blindado/).
 
@@ -94,7 +94,7 @@ Revisa la lista completa en [documentos para un auto blindado](/blog/documentos-
 ## Preguntas frecuentes
 
 **¿La Escalade blindada genera mejor monto que una Suburban blindada?**
-Generalmente sí — la Escalade tiene mayor valor base en todas las versiones equivalentes. Para el mismo nivel de blindaje y condición, la diferencia en monto puede ser de $200,000–$400,000 MXN en favor de la Escalade.
+Puede tener un valor base distinto, pero no conviene asumir una diferencia fija. Deben compararse año, versión, kilometraje, condición, documentación y blindaje verificable de ambas unidades.
 
 **¿Puedo solicitar un préstamo si mi Escalade no está blindada?**
 Sí. El blindaje no es obligatorio. SWIP revisa el año, la versión, el kilometraje, el historial de servicio, la condición y la documentación del vehículo para calcular un estimado.

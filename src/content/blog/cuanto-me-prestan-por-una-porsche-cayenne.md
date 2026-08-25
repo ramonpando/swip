@@ -1,38 +1,40 @@
 ---
-title: "¿Cuánto Prestan por un Porsche Cayenne en México?"
-seoTitle: "Valor de Porsche Cayenne: ¿Cuánto te Prestan?"
-description: "Descubre cuánto te pueden prestar por un Porsche Cayenne según versión, año, kilometraje y condición. Rangos de $400 mil a $2.5 millones MXN."
+title: "¿Cuánto prestan por un Porsche Cayenne en México?"
+seoTitle: "Porsche Cayenne: precio y cuánto te prestan"
+description: "Consulta el valor de referencia de un Porsche Cayenne y cuánto podrías obtener según versión, año, kilometraje, historial y condición."
+seoDescription: "Porsche Cayenne: precios de referencia y rangos orientativos de préstamo por versión, año, kilometraje, historial y condición en México."
 date: "2026-05-22"
-updatedDate: "2026-08-07"
+updatedDate: "2026-08-25"
 category: "SUVs Premium"
 slug: "cuanto-me-prestan-por-una-porsche-cayenne"
 draft: false
 ---
 
-El valor de un Porsche Cayenne usado cambia de forma importante según la versión y el año. Como garantía, el rango orientativo de préstamo va de $400,000 a $2,500,000 MXN. El monto depende también del kilometraje, historial de servicio y condición real. Un Cayenne base y un Turbo GT del mismo año pueden tener diferencias de varios millones de pesos en el mercado.
+El valor de un Porsche Cayenne usado cambia de forma importante según la versión, el año y la condición. Como referencia interna de SWIP, un caso elegible puede ubicarse aproximadamente entre **$400,000 y $2,500,000 MXN**. Este rango no es una oferta ni sustituye la valuación física: el monto final también depende del kilometraje, historial, documentación y demanda observable de la unidad concreta.
 
 SWIP distingue cada versión con una valuación especializada, en lugar de aplicar una tabla genérica. Ofrecemos [préstamos con garantía de autos de lujo](/prestamo-con-garantia-de-autos-de-lujo/) con valuación a domicilio en CDMX y Querétaro. La página de [empeño de autos](/empeno-de-autos/) explica el proceso, las modalidades y los requisitos generales. A continuación puedes comparar los rangos y factores que determinan cuánto te pueden prestar por tu Cayenne.
 
-## La familia Cayenne: versiones con diferencias de valor enormes
+## Precio de un Porsche Cayenne nuevo como referencia
 
-El Cayenne es el SUV más vendido de Porsche, y su gama en México abarca desde versiones accesibles hasta el Turbo GT, que es uno de los SUVs de mayor precio del mercado:
+El precio de lista de un vehículo nuevo sirve para identificar la posición de cada versión, pero **no determina por sí solo el valor de un Cayenne usado ni el monto del préstamo**. Porsche México mostraba estas referencias al actualizar esta guía:
 
-| Categoría | Versiones | Rango de precio original |
-|-----------|-----------|--------------------------|
-| Máximo rendimiento | Turbo GT | $5,000,000 – $6,500,000 MXN |
-| Alto rendimiento | Turbo S E-Hybrid, Turbo | $3,500,000 – $5,000,000 MXN |
-| Performance media | GTS, S | $2,200,000 – $3,200,000 MXN |
-| Entrada gama | Cayenne, E-Hybrid base | $1,500,000 – $2,200,000 MXN |
+| Versión 2027 | Precio de lista desde* |
+|--------------|------------------------|
+| Cayenne | $1,878,000 MXN |
+| Cayenne S | $2,218,000 MXN |
+| Cayenne GTS | $2,568,000 MXN |
+| Cayenne Turbo E-Hybrid | $3,098,000 MXN |
+| Cayenne Turbo GT | $3,398,000 MXN |
 
-La diferencia entre un Cayenne base y un Turbo GT es de $3,500,000–$5,000,000 MXN en precio de compra. Esa diferencia se mantiene — en mayor o menor medida — en el mercado secundario.
+\*Precios publicados por Porsche México consultados el 25 de agosto de 2026; pueden cambiar y corresponden a unidades nuevas, no a valores de reventa. La gama actual también incluye variantes Coupé, híbridas y eléctricas. Consulta el [configurador oficial de Porsche México](https://www.porsche.com/mexico/models/cayenne/configure/) para verificar la oferta vigente.
 
 ## Rangos orientativos por versión
 
 | Versión | Año orientativo | Rango de préstamo estimado |
 |---------|----------------|---------------------------|
-| Turbo GT | 2022-2025 | $1,800,000 – $2,500,000 MXN |
-| Turbo S E-Hybrid | 2020-2024 | $1,500,000 – $2,200,000 MXN |
-| Turbo (Coupe o SUV) | 2020-2024 | $1,200,000 – $1,900,000 MXN |
+| Turbo GT | 2022-2026 | $1,800,000 – $2,500,000 MXN |
+| Turbo S E-Hybrid / Turbo E-Hybrid | 2020-2026 | $1,500,000 – $2,200,000 MXN |
+| Turbo (Coupé o SUV) | 2020-2024 | $1,200,000 – $1,900,000 MXN |
 | GTS (Coupe o SUV) | 2022-2025 | $950,000 – $1,500,000 MXN |
 | Cayenne S | 2022-2025 | $750,000 – $1,200,000 MXN |
 | Cayenne S | 2018-2021 (Cayenne III) | $550,000 – $900,000 MXN |
@@ -40,7 +42,7 @@ La diferencia entre un Cayenne base y un Turbo GT es de $3,500,000–$5,000,000 
 | Cayenne (base) | 2021-2025 | $500,000 – $800,000 MXN |
 | Cayenne (base) | 2018-2020 (Cayenne III) | $400,000 – $650,000 MXN |
 
-Rangos orientativos. El monto exacto depende de la valuación presencial con el vehículo real.
+Rangos internos orientativos para casos elegibles; no son una promesa de préstamo. El monto exacto depende de la revisión del vehículo y de las condiciones comunicadas antes de contratar.
 
 ## El Cayenne Coupe vs. Cayenne SUV: ¿afecta el monto?
 
@@ -49,7 +51,7 @@ El Cayenne tiene dos carrocerías desde 2019:
 - **Cayenne SUV** (carrocería tradicional): Mayor practicidad, mercado secundario más amplio
 - **Cayenne Coupe** (carrocería fastback): Diseño más deportivo, precio original más alto, mercado secundario más específico
 
-En términos de monto de préstamo, la diferencia entre ambas carrocerías en la misma versión es de $100,000–$300,000 MXN aprox. a favor del Coupe en versiones altas (Turbo, Turbo GT). En versiones medias (S, base), la diferencia es menor porque el mercado secundario es más uniforme.
+La carrocería Coupé suele partir de un precio de lista diferente, pero eso no permite aplicar una prima fija en el mercado usado. Para comparar correctamente deben coincidir versión, año, kilometraje, equipamiento, historial y estado; después se revisan referencias reales de unidades comparables.
 
 ## Qué determina el monto de tu Cayenne
 
@@ -73,7 +75,7 @@ El mantenimiento en agencia Porsche autorizada es especialmente importante para 
 - El sistema de suspensión PDCC (Active Roll Stabilization) y el PASM tienen costos de mantenimiento altos — el historial confirma que no hay problemas diferidos
 - Para el E-Hybrid, el historial confirma el estado del sistema de alta tensión
 
-Sin historial de agencia Porsche, el descuento de valor percibido puede ser de $200,000–$400,000 MXN dependiendo de la versión.
+La ausencia de historial verificable aumenta la incertidumbre sobre el mantenimiento. No existe un descuento único aplicable a todos los Cayenne: el ajuste depende de la versión, el kilometraje, la evidencia disponible y el estado observado.
 
 ### El kilometraje
 
@@ -93,11 +95,11 @@ El valuador presta atención a:
 
 ## El Cayenne como garantía: liquidez superior en el segmento
 
-El Cayenne es uno de los SUVs de lujo con mayor liquidez en el mercado secundario mexicano — es el SUV Porsche más vendido por amplio margen, lo que significa más compradores potenciales en el mercado secundario.
+El Cayenne tiene presencia frecuente en el mercado secundario mexicano, pero la facilidad de colocación cambia mucho entre una versión base, una híbrida y una Turbo GT. SWIP revisa referencias comparables para la configuración exacta en lugar de asumir que toda la familia tiene la misma liquidez.
 
-- **Versiones Turbo y Turbo GT**: Activos de mercado más específico. Compradores son compradores serios con capital. Modalidad con resguardo casi siempre la correcta.
-- **Versiones S y GTS**: Buena retención relativa. Mercado más amplio. Compatible con modalidad sin resguardo para quienes priorizan mantener la movilidad.
-- **Cayenne base y E-Hybrid**: Alta liquidez por el precio de entrada más accesible en el segmento. Mercado secundario activo en CDMX y Guadalajara.
+- **Versiones Turbo y Turbo GT**: requieren comparables de la misma configuración y una revisión detallada del equipamiento.
+- **Versiones S y GTS**: se evalúan por carrocería, año, historial y condición, no solo por la insignia.
+- **Cayenne base, E-Hybrid y eléctricos**: necesitan referencias separadas porque su tren motriz, batería y equipamiento cambian la valuación.
 
 Para la decisión entre modalidades: [¿con resguardo o sin dejarlo para un auto de lujo?](/blog/con-resguardo-o-sin-dejarlo-para-auto-de-lujo/)
 
@@ -119,8 +121,8 @@ Depende de la versión exacta. El Turbo S E-Hybrid tiene precio original superio
 **¿Aceptan Cayenne de generaciones anteriores (Cayenne I, 955/957)?**
 Los Cayenne de primera generación (2003-2010) tienen valores de mercado bajos en México. La operación raramente es viable dentro del esquema SWIP. Para el Cayenne II (2010-2018), es posible en versiones Turbo y GTS con bajo kilometraje y documentación completa.
 
-**¿El Cayenne GTS Coupe de 2022-2024 tiene buena demanda en el mercado secundario?**
-Sí. Es una de las versiones con mejor retención relativa por ser una configuración deportiva con carrocería Coupe — combina los dos atributos que el mercado premiumiza. El monto orientativo para esa versión está entre $900,000 y $1,500,000 MXN dependiendo del año y condición.
+**¿El Cayenne GTS Coupé de 2022-2024 puede alcanzar el rango alto?**
+Puede hacerlo si coincide con referencias comparables y tiene kilometraje, historial, documentación y condición favorables. El rango interno orientativo es de $950,000 a $1,500,000 MXN, sujeto a la valuación del vehículo real.
 
 **¿Funciona en Querétaro también?**
 Sí. SWIP opera en Querétaro con valuación en domicilio con el mismo proceso que en CDMX. [Ver operaciones en Querétaro](/blog/empeno-de-autos-en-queretaro/).
@@ -135,4 +137,4 @@ Pje. Interlomas 6, Bosques de las Palmas, Huixquilucan, Estado de México, C.P. 
 WhatsApp / Teléfono: 55 5405 5089  
 Atención en CDMX y Querétaro
 
-Si tienes un Porsche Cayenne y quieres saber el monto real que puedes obtener, comparte por WhatsApp la versión exacta (incluyendo si es Coupe o SUV), año, kilometraje y si tienes historial de agencia Porsche. El equipo de SWIP puede darte un estimado inicial en minutos antes de agendar la valuación en domicilio.
+Si tienes un Porsche Cayenne y quieres una primera orientación, comparte por WhatsApp la versión exacta —incluyendo si es Coupé o SUV—, año, kilometraje, ciudad e historial disponible. Con esos datos SWIP puede revisar si el caso aplica antes de agendar la valuación.

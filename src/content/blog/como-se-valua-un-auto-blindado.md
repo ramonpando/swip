@@ -2,7 +2,7 @@
 title: "¿Cómo se valúa un auto blindado?"
 description: "La valuación de un auto blindado evalúa dos componentes por separado: el vehículo base y el blindaje. Conoce qué revisa el valuador, qué documentos cambian el resultado y qué errores reducen la oferta."
 date: "2026-05-08"
-updatedDate: "2026-07-29"
+updatedDate: "2026-08-25"
 category: "Autos Blindados"
 slug: "como-se-valua-un-auto-blindado"
 draft: false
@@ -26,9 +26,9 @@ Si la unidad forma parte del inventario propio de una empresa de blindaje, consu
 
 **Sobre el blindaje:**
 
-- Nivel de protección (B4, B5, B6 son los niveles más frecuentes en México para uso privado)
+- Nivel de protección declarado y estándar de referencia
 - Empresa instaladora y su reconocimiento en el mercado
-- Certificado de blindaje: vigencia, nivel documentado y condiciones del ensayo
+- Certificado o documentación del blindaje: nivel, instalador, fecha y alcance identificables
 - Antigüedad de la instalación
 - Estado visible del blindaje: vidrios, sellos, puertas y carrocería
 
@@ -40,12 +40,12 @@ El blindaje agrega valor real cuando está documentado, instalado por empresa re
 
 - **Sin certificado:** el nivel no se puede acreditar. El valuador solo puede estimar por inspección visual, lo que genera incertidumbre y reduce el valor asignable.
 - **Empresa desconocida o sin historial:** la calidad de la instalación no es verificable. Eso aumenta el riesgo percibido.
-- **Blindaje con más de 8-10 años:** los materiales del blindaje tienen vida útil. Un blindaje muy antiguo pierde valor residual, independientemente del nivel original.
+- **Instalación antigua sin evidencia de mantenimiento:** la edad por sí sola no define un descuento fijo, pero aumenta la importancia de revisar vidrios, sellos, puertas, suspensión y documentación.
 - **Daños en componentes críticos:** vidrios con impactos, sellos comprometidos o puertas con desalineación reducen el valor funcional.
 
 ## Qué documentos cambian la valuación
 
-El documento que más impacto tiene en la valuación es el **certificado de blindaje**. Este documento acredita el nivel de protección (balística, explosivos o ambos), la empresa que realizó la instalación y las condiciones bajo las que fue ensayado.
+El documento que más impacto tiene en la valuación es el **certificado o expediente del blindaje**. Debe permitir identificar el nivel declarado, la empresa que realizó la instalación, la fecha y los componentes o ensayos que documenta.
 
 Sin él, la valuación del componente de blindaje es estimada. Con él, el valuador puede asignar un valor con base en nivel acreditado y empresa verificable.
 
@@ -65,7 +65,7 @@ Los errores más comunes que reducen la oferta en vehículos blindados:
 - Presentar el vehículo sin el certificado de blindaje y esperar que se valore el nivel por inspección visual
 - Llegar con tenencias vencidas o verificación pendiente
 - No tener la factura original disponible o tenerla a nombre de persona distinta
-- Desconocer el nivel de blindaje instalado (B4, B5, B6)
+- Desconocer el nivel declarado o el estándar con el que se documentó
 - No comunicar si existe financiamiento activo sobre el vehículo
 
 Todos esos puntos son resolvibles antes de la valuación. Lo conveniente es revisar [los requisitos](/requisitos/) y preparar el expediente antes de agendar la revisión.
@@ -73,7 +73,7 @@ Todos esos puntos son resolvibles antes de la valuación. Lo conveniente es revi
 ## Preguntas frecuentes
 
 **¿Cuánto tiempo tarda una valuación de auto blindado?**
-La revisión es más detallada que para un auto convencional porque se analiza el componente de blindaje por separado. En la mayoría de los casos la valuación se completa el mismo día de la visita. Si toda la documentación está lista, el proceso completo hasta la firma puede cerrar en 24-48 horas.
+La revisión es más detallada que para un auto convencional porque el blindaje se analiza por separado. El tiempo depende de la condición, la documentación y la posibilidad de verificar la instalación; el expediente completo suele reducir intercambios posteriores.
 
 **¿La valuación es diferente si el blindaje lo instaló la agencia o un taller externo?**
 No necesariamente. Lo que importa es que exista certificado con nivel acreditado y empresa verificable. Algunos talleres independientes tienen mejor reputación y documentación que ciertas instalaciones de agencia. El certificado es el documento clave, no el origen de la instalación.
@@ -89,3 +89,5 @@ WhatsApp / Teléfono: 55 5405 5089
 Atención en CDMX y Querétaro
 
 Para entender [cuánto te pueden prestar por tu auto blindado](/blog/cuanto-me-prestan-por-un-auto-blindado/) o para ver qué [documentos necesitas reunir antes de la valuación](/blog/documentos-para-empenar-o-dejar-en-garantia-un-auto-blindado/), revisa los artículos del cluster. Si ya tienes el expediente listo, contacta al equipo de SWIP directamente.
+
+**Referencia técnica:** la [NMX-D-226-1998-SCFI](https://platiica.economia.gob.mx/normalizacion/nmx-d-226-1998-scfi/) establece niveles de protección y métodos de prueba para materiales balísticos usados en vehículos. Es una referencia para interpretar documentación técnica; no asigna valor comercial ni sustituye la inspección.

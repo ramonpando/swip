@@ -1,26 +1,28 @@
 ---
-title: "¿Cuánto Prestan por una Mercedes-AMG G63 en México?"
-description: "Consulta rangos estimados de $1 a $3 millones para una Mercedes-AMG G63, según año, kilometraje, historial y condición. Valuación especializada."
-seoTitle: "Mercedes-AMG G63: ¿Cuánto te Prestan en México?"
-seoDescription: "Consulta cuánto te prestan por una Mercedes-AMG G63: rangos de $1 a $3 millones según año, versión, kilometraje y condición. Valuación especializada."
+title: "¿Cuánto prestan por una Mercedes-AMG G63 en México?"
+description: "Consulta el valor de referencia y cuánto podrías obtener por una Mercedes-AMG G63 según año, kilometraje, historial, equipamiento y condición."
+seoTitle: "Mercedes-AMG G63: valor y cuánto te prestan"
+seoDescription: "Mercedes-AMG G63: rangos orientativos de $1 a $3 millones según año, kilometraje, historial, equipamiento y condición en México."
 date: "2026-05-13"
-updatedDate: "2026-08-07"
+updatedDate: "2026-08-25"
 category: "Autos de lujo"
 slug: "cuanto-me-prestan-por-una-mercedes-g63"
 draft: false
 ---
 
-Por una Mercedes-AMG G63, el rango orientativo de préstamo va de $1,000,000 a $3,000,000 MXN. El monto cambia según el año, kilometraje, historial de servicio, equipamiento y condición real del vehículo.
+Por una Mercedes-AMG G63 elegible, la referencia interna de SWIP va aproximadamente de **$1,000,000 a $3,000,000 MXN**. No es una oferta garantizada: el monto cambia según el año, kilometraje, historial de servicio, equipamiento, documentación, condición y referencias de mercado disponibles para la unidad concreta.
 
 La G63 conserva mejor su valor que muchos vehículos del segmento premium y requiere una valuación específica por versión. En SWIP hacemos [préstamos con garantía de autos de lujo](/prestamo-con-garantia-de-autos-de-lujo/) y revisamos el vehículo real antes de emitir una oferta formal. La guía de [empeño de autos](/empeno-de-autos/) concentra las modalidades, requisitos, costos y cobertura. A continuación puedes comparar rangos por año y los factores que más afectan el monto.
 
-## Por qué la G63 tiene una de las mejores retenciones de valor del segmento
+## Por qué una G63 necesita valuación específica
 
-La Mercedes-Benz G-Class y su versión AMG mantienen valor de forma inusualmente alta por razones estructurales del mercado:
+No basta con identificarla como “Clase G”. La G63 debe separarse de una G 500 y de otras variantes, y después confirmarse año, configuración y equipamiento. Esos datos importan por tres razones:
 
-1. **Producción limitada y alta demanda**: Mercedes-Benz produce un número relativamente bajo de G63 anuales para el mercado mexicano, lo que mantiene la demanda activa en el mercado secundario.
-2. **Identificación de marca**: la G-Class es uno de los SUVs más reconocibles y deseados en el segmento premium. Eso se traduce en liquidez del activo — hay compradores para una G63 en buen estado independientemente del año.
-3. **Precio de lista sostenido**: a diferencia de otros SUVs de lujo que bajan de precio de lista con los años, la G-Class tiende a mantener o subir el precio de lista, lo que apoya la retención del valor de los modelos usados.
+1. **La versión cambia la referencia:** una G63 AMG no se compara directamente con una G 500.
+2. **El equipamiento varía por unidad:** paquetes AMG y opciones MANUFAKTUR pueden modificar el precio original, pero su recuperación en reventa debe comprobarse con comparables.
+3. **El estado mecánico pesa mucho:** suspensión, electrónica, frenos, llantas e historial pueden cambiar materialmente la valuación.
+
+Como contexto, Mercedes-Benz México publicaba en agosto de 2026 precios desde $3,890,000 MXN para Clase G y desde $4,949,000 MXN para otra configuración de gasolina dentro de la gama. Son referencias de vehículos nuevos, no valores de reventa. Consulta la [gama oficial de Mercedes-Benz México](https://www.mercedes-benz.com.mx/es/passengercars/models.html) para verificar precios y disponibilidad actuales.
 
 ## Rangos orientativos por año y versión
 
@@ -30,21 +32,21 @@ La Mercedes-Benz G-Class y su versión AMG mantienen valor de forma inusualmente
 | 2022 | G63 AMG | $1,700,000 – $2,400,000 MXN |
 | 2020-2021 | G63 AMG | $1,400,000 – $2,000,000 MXN |
 | 2019 | G63 AMG | $1,200,000 – $1,700,000 MXN |
-| 2018 | G63 AMG (generación W464) | $1,000,000 – $1,500,000 MXN |
+| 2018-2019 | G63 AMG | $1,000,000 – $1,700,000 MXN |
 | Ediciones especiales (Stronger Than Time, etc.) | — | Evaluación individual |
 
-Rangos orientativos. El monto exacto sale de la valuación en persona. Una G63 2023 con equipamiento de fábrica completo, bajo kilometraje e historial en agencia Mercedes-Benz puede estar en el límite superior. Una del mismo año con kilometraje alto o sin historial verificable estará más abajo.
+Rangos internos orientativos para casos elegibles; no representan una aprobación ni una oferta. El monto exacto se define después de revisar el vehículo y comunicar las condiciones aplicables.
 
 ## Qué determina el monto de tu G63
 
 ### Color y equipamiento de fábrica
 
-En la G63, el color tiene un impacto inusualmente alto en el valor de mercado. Los colores más demandados en el mercado secundario mexicano — negro, gris grafito, blanco designo polar — tienen mejor precio de reventa que colores menos comunes.
+El color y la configuración pueden influir en el número de comparables disponibles, pero no existe una prima fija aplicable a todos los vehículos. Primero se confirma que pintura, interiores y paquetes correspondan con la documentación y la configuración de fábrica.
 
 El equipamiento de AMG que más impacta el valor:
-- **Paquete de exteriores de carbono AMG**: sube el valor de reventa de forma medible
-- **AMG Performance Exhaust**: equipamiento reconocible en el mercado secundario
-- **AMG Ride Control+ / ABC**: la suspensión activa en buen estado es un factor positivo; con fallas, es un factor negativo significativo
+- **Paquete exterior de carbono AMG**: se documenta y se contrasta con unidades comparables.
+- **Sistema de escape AMG Performance**: forma parte de la configuración que debe verificarse.
+- **Tren de rodaje con amortiguación adaptativa**: una advertencia activa o una reparación pendiente afecta la condición. Mercedes-Benz describe este sistema en la [ficha oficial de Clase G](https://www.mercedes-benz.com.mx/es/passengercars/models/suv/g-class/overview.html).
 
 ### Historial de servicio en agencia Mercedes-Benz
 
@@ -86,14 +88,14 @@ Lista completa: [requisitos generales](/requisitos/).
 **¿La G63 edición especial (Stronger Than Time, G manufaktur, etc.) genera un monto mayor?**
 Depende de la edición y su demanda en el mercado secundario mexicano. Algunas ediciones especiales sí tienen mayor valor; otras son valoradas de forma similar a las versiones estándar. El valuador considera la referencia específica del mercado para cada caso.
 
-**¿La G500 (versión no AMG) genera el mismo monto que la G63?**
-No. La G500 y la G400d tienen menor precio de lista y menor demanda en el mercado secundario que la G63. El monto de préstamo sobre una G500 será notablemente menor al de una G63 del mismo año.
+**¿La G 500 genera el mismo monto que la G63?**
+No se deben usar como equivalentes. Tienen motorización, equipamiento y referencias de mercado diferentes; por eso cada versión requiere sus propios comparables. El monto puede ser distinto incluso si ambas unidades son del mismo año.
 
-**¿Qué pasa si mi G63 tiene la suspensión ABC con advertencia activa?**
-La suspensión ABC de la G-Class es un sistema de alto costo de reparación. Si hay fallas activas o advertencias, el valuador lo considera y ajusta el monto ofrecido hacia abajo — puede ser un ajuste significativo si la falla requiere reparación costosa.
+**¿Qué pasa si mi G63 muestra una advertencia de suspensión?**
+La valuación debe identificar la causa y el costo probable de corrección. Una alerta activa impide tratar la unidad como si estuviera en condición normal y puede reducir el monto hasta contar con un diagnóstico verificable.
 
-**¿Puedo pedir un préstamo sobre una G63 importada de Estados Unidos con temporales?**
-Vehículos con importación temporal no tienen la documentación definitiva que SWIP requiere. Vehículos con importación definitiva y factura regularizada en México sí pueden evaluarse.
+**¿Puedo solicitar una evaluación para una G63 importada?**
+Sí, siempre que la documentación permita acreditar propiedad y situación legal en México. SWIP revisa factura, pedimento o documentación aplicable antes de confirmar si la unidad puede continuar en el proceso.
 
 ---
 
@@ -102,4 +104,4 @@ Pje. Interlomas 6, Bosques de las Palmas, Huixquilucan, Estado de México, C.P. 
 WhatsApp / Teléfono: 55 5405 5089  
 Atención en CDMX y Querétaro
 
-Si tienes una Mercedes-Benz G63 y quieres saber el monto real que puedes obtener, comparte año, kilometraje y condición general por WhatsApp. El equipo de SWIP puede darte un estimado inicial en minutos antes de avanzar a la valuación en persona.
+Si tienes una Mercedes-AMG G63 y quieres una primera orientación, comparte año, kilometraje, ciudad, historial y condición general por WhatsApp. Con esos datos SWIP puede revisar si el caso aplica antes de avanzar a la valuación física.

@@ -7,11 +7,11 @@ import RelatedLinks from '../../components/RelatedLinks.astro';
 const WHATSAPP = 'https://wa.me/5215554055089?text=Hola%2C%20quiero%20cotizar%20un%20pr%C3%A9stamo%20con%20garant%C3%ADa%20de%20mi%20auto%20blindado';
 
 const faqs = [
-  { q: '¿Cómo se valúa un vehículo blindado?', a: 'El blindaje certificado representa un valor adicional comprobable: tiene costo de instalación documentado, nivel certificado y vida útil. Swip valúa el vehículo base más el blindaje como componente separado, lo que resulta en un monto de préstamo que refleja el activo real — no solo el valor del auto sin blindaje.' },
-  { q: '¿Qué nivel de blindaje aceptan?', a: 'Aceptamos vehículos con blindaje de nivel II hasta NIJ IV y superiores. El blindaje debe estar instalado por una armadora certificada. Aceptamos cualquier marca de vehículo con blindaje documentado.' },
+  { q: '¿Cómo se valúa un vehículo blindado?', a: 'Revisamos por separado el vehículo base y el blindaje. La documentación de la instalación, el nivel de protección, la empresa instaladora, el estado de vidrios y componentes, la antigüedad y las referencias comparables ayudan a determinar cuánto valor puede reconocerse. El resultado siempre queda sujeto a revisión física y documental.' },
+  { q: '¿Qué nivel de blindaje aceptan?', a: 'Cada caso se revisa según el nivel documentado, la empresa instaladora, la condición del vehículo y la posibilidad de verificar la instalación. Comparte marca, modelo, año y documentación disponible para confirmar si la unidad puede evaluarse.' },
   { q: '¿Puedo usar mi auto blindado si lo dejo en resguardo?', a: 'En la modalidad con resguardo el vehículo queda en nuestras instalaciones durante el plazo del préstamo. Si necesitas continuar usando el vehículo, evalúa la modalidad sin resguardo — sujeta a condiciones específicas para vehículos blindados.' },
   { q: '¿Qué documentos adicionales necesito para un auto blindado?', a: 'Además de los documentos estándar (factura, identificación, comprobante de domicilio), es útil contar con la certificación o documentación del blindaje instalado. Si no la tienes, lo evaluamos directamente en la inspección física.' },
-  { q: '¿Cuánto puedo obtener por un auto blindado?', a: 'Depende del vehículo base y del nivel de blindaje. Un vehículo blindado de segmento premium puede generar préstamos significativamente más altos que el mismo modelo sin blindaje. Para un estimado, contáctanos con marca, modelo, año y nivel de blindaje aproximado.' },
+  { q: '¿Cuánto puedo obtener por un auto blindado?', a: 'Depende del valor del vehículo base, el blindaje verificable, la documentación y la condición real. No se aplica un porcentaje único. Para una primera orientación, comparte marca, modelo, año, kilometraje, ciudad y documentación del blindaje.' },
 ];
 
 const schema = [
@@ -37,7 +37,7 @@ const schema = [
     "provider": { "@id": "https://swip.mx/#organization" },
     "currency": "MXN",
     "loanType": "SecuredLoan",
-    "requiredCollateral": "Vehículo blindado certificado como garantía prendaria",
+    "requiredCollateral": "Vehículo blindado sujeto a revisión física y documental",
     "amount": {
       "@type": "MonetaryAmount",
       "minValue": 90000,
@@ -92,8 +92,8 @@ const schema = [
       <h1 class="hero-title">El blindaje<br />tiene valor.<br /><em>Lo reconocemos.</em></h1>
       <p class="hero-body">
         La mayoría de las empresas ignoran el valor del blindaje o lo subestiman.
-        Swip valúa el vehículo base más el blindaje como lo que es:
-        un activo con costo comprobable y valor de mercado real. Si el caso requiere
+        Swip revisa por separado el vehículo base y el blindaje documentado para
+        estimar el valor reconocible del conjunto. Si el caso requiere
         contexto adicional, compara el <a href="/empeno-de-autos/">empeño de autos</a>
         y revisa también nuestras <a href="/preguntas-frecuentes/">preguntas frecuentes</a>.
       </p>
@@ -112,9 +112,9 @@ const schema = [
         <h2 class="section-title">Por qué otros<br />subestiman tu blindado.</h2>
       </div>
       <div class="section-text">
-        <p>Un vehículo blindado tiene dos componentes de valor: el auto base y el blindaje instalado. El blindaje certificado de nivel III en una Suburban puede representar $400,000–$800,000 MXN adicionales sobre el valor del vehículo sin blindar.</p>
-        <p>La mayoría de las casas de empeño y empresas de préstamo no tienen criterios para valuar el blindaje correctamente. Aplican el valor del auto base y tratan el blindaje como un accesorio secundario — cuando en realidad es una inversión mayor documentada.</p>
-        <p>Swip trabaja con los parámetros correctos: valor del vehículo base + costo del blindaje con depreciación real = monto de préstamo justo.</p>
+        <p>Un vehículo blindado tiene dos componentes que deben analizarse: el auto base y la instalación de protección. El segundo no conserva automáticamente su costo original; su valor reconocible depende de la documentación, el nivel, la empresa instaladora, la antigüedad y el estado actual.</p>
+        <p>Una valuación basada únicamente en una tabla del vehículo base puede omitir información relevante. En SWIP se revisan ambos componentes y se buscan referencias comparables antes de definir una orientación.</p>
+        <p>No aplicamos una suma fija por nivel de blindaje. El monto se determina caso por caso y se comunica junto con las condiciones antes de contratar.</p>
       </div>
     </div>
   </section>
@@ -122,28 +122,28 @@ const schema = [
   <!-- NIVELES DE BLINDAJE -->
   <section class="content-section">
     <div class="section-inner">
-      <p class="section-eyebrow">BLINDAJES QUE ACEPTAMOS</p>
-      <h2 class="section-title">Cualquier nivel,<br />cualquier marca.</h2>
+      <p class="section-eyebrow">QUÉ REVISAMOS</p>
+      <h2 class="section-title">Nivel, instalación,<br />estado y documentos.</h2>
       <div class="levels-grid">
         <div class="level-card">
-          <p class="level-tag">NIVEL II – III</p>
-          <h3>Protección básica y media</h3>
-          <p>Blindaje contra arma corta y ciertos rifles. El más común en vehículos civiles de seguridad en México.</p>
+          <p class="level-tag">NIVEL DOCUMENTADO</p>
+          <h3>Protección verificable</h3>
+          <p>Revisamos la clasificación declarada y la documentación disponible. La NMX-D-226-1998-SCFI establece niveles y métodos de prueba para materiales usados en vehículos blindados.</p>
         </div>
         <div class="level-card">
-          <p class="level-tag">NIVEL III+ – IV</p>
-          <h3>Protección avanzada</h3>
-          <p>Resistencia a rifles de alto poder. Instalación más compleja, mayor peso y mayor valor. Evaluación especializada.</p>
+          <p class="level-tag">INSTALACIÓN</p>
+          <h3>Origen y trazabilidad</h3>
+          <p>Identificamos quién realizó el trabajo, cuándo se instaló y qué componentes cubre. La inversión original no equivale automáticamente al valor actual.</p>
         </div>
         <div class="level-card">
-          <p class="level-tag">CUALQUIER MARCA</p>
+          <p class="level-tag">VEHÍCULO BASE</p>
           <h3>Vehículo base</h3>
-          <p>Aceptamos vehículos blindados de cualquier marca — desde Suburban y Tahoe hasta BMW, Mercedes y Range Rover blindados.</p>
+          <p>Marca, versión, año, kilometraje, historial, condición y situación documental se analizan antes de considerar el blindaje.</p>
         </div>
         <div class="level-card">
-          <p class="level-tag">REQUISITO</p>
-          <h3>Armadora certificada</h3>
-          <p>El blindaje debe estar instalado por una armadora reconocida. Sin modificaciones caseras o no certificadas.</p>
+          <p class="level-tag">CONDICIÓN</p>
+          <h3>Revisión física</h3>
+          <p>Vidrios, sellos, puertas, suspensión y funcionamiento general ayudan a determinar si el conjunto conserva valor reconocible.</p>
         </div>
       </div>
     </div>
@@ -159,7 +159,7 @@ const schema = [
       <div class="section-text">
         <p>Entendemos que quien tiene un vehículo blindado valora la privacidad. Nuestro proceso está diseñado para ser completamente discreto: valuación en tu domicilio o en nuestras instalaciones con acceso controlado, sin exposición innecesaria del vehículo.</p>
         <p>El resguardo de vehículos blindados se realiza en instalaciones con medidas de seguridad adicionales. Tu vehículo no se mezcla con otros — recibe el tratamiento que corresponde a un activo de ese valor.</p>
-        <p>Desde el primer contacto hasta la firma del contrato, el proceso puede completarse en el mismo día hábil.</p>
+        <p>El tiempo depende de que la documentación esté completa y de que pueda verificarse la instalación. Después de la revisión recibirás las condiciones aplicables antes de decidir si avanzas.</p>
       </div>
     </div>
   </section>
@@ -250,12 +250,12 @@ const schema = [
       {
         href: '/blog/cuanto-tarda-el-proceso-para-auto-premium-blindado-exotico/',
         label: 'Tiempos del proceso',
-        description: 'El proceso para blindados puede completarse el mismo día hábil. Ve los tiempos reales de cada etapa.',
+        description: 'Conoce las etapas y qué documentación puede acelerar o detener la revisión de un vehículo blindado.',
       },
       {
         href: '/blog/necesito-liquidez-urgente-tengo-un-auto/',
         label: 'Necesito liquidez urgente',
-        description: 'Si tu situación requiere dinero rápido, ve cómo un auto blindado puede darte liquidez en menos de 24 horas.',
+        description: 'Si necesitas liquidez, revisa qué datos permiten saber primero si tu auto blindado puede aplicar.',
       },
     ]}
   />

@@ -2,6 +2,7 @@
 title: "¿Puedo seguir usando mi auto blindado durante el préstamo?"
 description: "En SWIP puedes conservar el uso de tu auto blindado con monitoreo GPS hasta $400,000 MXN. Para montos mayores, la modalidad con resguardo es la estructura habitual. Conoce qué determina la modalidad correcta para un blindado."
 date: "2026-05-13"
+updatedDate: "2026-08-25"
 category: "Autos Blindados"
 slug: "puedo-seguir-usando-mi-auto-blindado-durante-el-prestamo"
 draft: false
@@ -51,7 +52,7 @@ La razón por la que la mayoría de las operaciones con blindados terminan en mo
 Un auto blindado tiene dos componentes que se suman:
 
 1. **El vehículo base**: una Suburban, un BMW X5, una Mercedes GLE — ya de por sí valen entre $700,000 y $2,000,000 MXN dependiendo del año y versión
-2. **El blindaje instalado**: nivel III en una Suburban puede representar $400,000–$800,000 MXN adicionales sobre el valor base, dependiendo de la armadora y el año de instalación
+2. **El blindaje instalado**: su valor reconocible depende del nivel documentado, empresa instaladora, antigüedad, condición y referencias; no se agrega una cantidad fija sobre el vehículo base.
 
 Eso resulta en activos de $1.2M a $2.5M+ MXN. Si el préstamo es proporcional al valor del activo, casi siempre supera el umbral de $400,000 MXN que define la modalidad.
 
@@ -104,7 +105,7 @@ En la modalidad sin resguardo existen restricciones de movilidad definidas en el
 Las condiciones específicas del seguro se detallan en el contrato. La cobertura está activa durante todo el plazo y el activo se trata como lo que es: un vehículo con blindaje, no solo el auto base.
 
 **¿Cuánto tiempo tarda el proceso para un blindado?**
-El proceso puede completarse el mismo día hábil desde el primer contacto hasta la firma. La valuación especializada de un blindado no implica más tiempo — implica una revisión más precisa. Hay más detalle en el artículo sobre [tiempos del proceso para autos premium](/blog/cuanto-tarda-el-proceso-para-auto-premium-blindado-exotico/).
+Depende de la agenda, el expediente y la posibilidad de verificar la instalación. Hay más detalle en el artículo sobre [qué determina los tiempos del proceso](/blog/cuanto-tarda-el-proceso-para-auto-premium-blindado-exotico/).
 
 **¿Qué pasa si mi blindado tiene un siniestro mientras está en resguardo?**
 El vehículo en resguardo tiene cobertura de seguro activa durante todo el plazo. Las condiciones específicas de cobertura se establecen en el contrato desde el inicio de la operación.

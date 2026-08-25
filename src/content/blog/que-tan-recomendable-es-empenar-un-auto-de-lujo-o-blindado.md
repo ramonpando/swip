@@ -2,7 +2,7 @@
 title: "¿Qué tan recomendable es empeñar un auto de lujo o blindado?"
 description: "Puede ser muy recomendable cuando la operación se hace correctamente: con valuación especializada, estructura transparente y una empresa que conozca el segmento. No es recomendable con casas de empeño convencionales que subestiman el activo con tablas genéricas."
 date: "2026-05-13"
-updatedDate: "2026-08-07"
+updatedDate: "2026-08-25"
 category: "Proceso"
 slug: "que-tan-recomendable-es-empenar-un-auto-de-lujo-o-blindado"
 draft: false
@@ -84,7 +84,7 @@ Para quien tiene un auto de lujo, blindado o exótico y está evaluando si hacer
 2. Valuación en persona — para confirmar ese monto con base en el estado real del vehículo
 3. Oferta formal antes de firmar — para comparar sin presión
 
-Si la oferta no convence, no hay obligación. Si convence, el depósito llega en menos de 24 horas.
+Si la oferta no convence, no hay obligación. Si decides avanzar, el contrato debe indicar las condiciones y el equipo confirma el momento de dispersión antes de la firma.
 
 ## Preguntas frecuentes
 

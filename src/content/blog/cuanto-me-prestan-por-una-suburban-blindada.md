@@ -2,7 +2,7 @@
 title: "¿Cuánto Prestan por una Chevrolet Suburban en México?"
 description: "Consulta cuánto puedes obtener por una Chevrolet Suburban estándar o blindada. El monto depende del año, versión, kilometraje, condición y blindaje."
 date: "2026-05-13"
-updatedDate: "2026-08-07"
+updatedDate: "2026-08-25"
 category: "Autos Blindados"
 slug: "cuanto-me-prestan-por-una-suburban-blindada"
 draft: false
@@ -22,8 +22,8 @@ Los rangos de la siguiente tabla corresponden a unidades blindadas. Para una Sub
 
 La Suburban tiene dos características que la hacen sólida como activo de garantía:
 
-1. **Alta demanda en el segmento de blindados en México**: es el vehículo blindado más común en el mercado mexicano — lo que significa alta liquidez si se necesita ejecutar la garantía
-2. **Capacidad de carga de blindaje**: la plataforma de la Suburban absorbe bien el peso adicional del blindaje sin comprometer la integridad estructural del vehículo
+1. **Referencias comparables**: suele haber unidades de distintos años y versiones que ayudan a construir una referencia, aunque cada instalación debe revisarse por separado.
+2. **Configuración de la unidad**: versión, capacidad, suspensión y trabajo de la empresa instaladora influyen en la condición final del vehículo.
 
 Una Suburban blindada de año reciente con documentación completa es uno de los activos más predecibles para una operación de este tipo.
 
@@ -53,9 +53,9 @@ El valuador de SWIP revisa dos componentes por separado:
 
 ### El blindaje
 
-- **Nivel certificado**: un NIJ III pesa más y protege más que un NIJ II — también vale más como componente. Un NIJ III en una Suburban puede representar $400,000–$700,000 MXN adicionales sobre el valor base.
-- **Armadora**: Solsegu, Epel y armadoras de primera línea tienen mayor valor de mercado que armadoras menos conocidas.
-- **Año de instalación y estado**: el blindaje tiene una vida útil recomendada. Uno instalado hace 3 años en buen estado vale más que uno de 10 años.
+- **Nivel documentado**: se interpreta junto con el estándar de referencia y el alcance de la instalación; no se aplica una suma fija por nivel.
+- **Empresa instaladora**: importa la trazabilidad, la documentación y la posibilidad de verificar el trabajo.
+- **Año de instalación y estado**: la antigüedad se analiza junto con vidrios, sellos, puertas, suspensión y evidencia de mantenimiento.
 - **Documentación**: la certificación del blindaje es el documento que comprueba el nivel y la armadora. Sin ella, el valuador estima el blindaje con mayor margen de conservadurismo.
 
 Para entender el proceso de valuación completo, revisa [cómo se valúa un auto blindado](/blog/como-se-valua-un-auto-blindado/).
@@ -91,8 +91,8 @@ Sí, mientras el valor del vehículo y el blindaje justifiquen la operación. Pa
 **¿Puedo solicitar un préstamo si mi Suburban no está blindada?**
 Sí. El blindaje no es obligatorio. El estimado se basa en el año, la versión, el kilometraje, el historial de servicio, la condición y la documentación de la Suburban.
 
-**¿La armadora del blindaje importa mucho para el monto?**
-Sí. Una Suburban con blindaje de Solsegu o Epel tiene mayor valor de reventa en el mercado que una con blindaje de armadora desconocida. Eso se refleja en el monto ofrecido.
+**¿La empresa instaladora importa para el monto?**
+Sí, porque permite revisar la trazabilidad y calidad documentada del trabajo. No se asigna una prima automática por nombre: también cuentan el nivel, la fecha, el estado y la evidencia disponible.
 
 **¿Puedo pedir un préstamo sobre mi Suburban si ya tiene varios años pero está en excelente condición?**
 El año importa, pero no es el único factor. Una Suburban Premier 2019 con 50,000 km, historial de agencia y blindaje bien documentado puede tener mejor monto que una 2022 con 90,000 km sin historial. El valuador revisa el activo completo.
@@ -101,7 +101,7 @@ El año importa, pero no es el único factor. Una Suburban Premier 2019 con 50,0
 Depende del saldo pendiente vs el valor del vehículo. Si hay suficiente capital acumulado (equity), es posible estructurar una operación. Más detalle en [¿puedo empeñar un auto si aún lo estoy pagando?](/blog/puedo-empenar-un-auto-de-lujo-si-aun-lo-estoy-pagando/)
 
 **¿Cuánto tarda el proceso para una Suburban blindada?**
-El proceso puede completarse el mismo día hábil: estimado inicial por WhatsApp en minutos, valuación en 1-2 horas y depósito en menos de 24 horas de firmado. El proceso completo está explicado en [¿cuánto tarda el proceso para un auto premium o blindado?](/blog/cuanto-tarda-el-proceso-para-auto-premium-blindado-exotico/)
+Depende de la agenda, la revisión física y la documentación del vehículo y del blindaje. El proceso completo está explicado en [qué determina los tiempos de una evaluación premium o blindada](/blog/cuanto-tarda-el-proceso-para-auto-premium-blindado-exotico/).
 
 ---
 

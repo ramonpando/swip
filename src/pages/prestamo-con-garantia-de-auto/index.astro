@@ -108,6 +108,25 @@ const schema = [
     </div>
   </section>
 
+  <section class="signal-bar" aria-label="Características de la evaluación vehicular">
+    <div>
+      <span>01</span>
+      <p>Cotización inicial con marca, modelo y año</p>
+    </div>
+    <div>
+      <span>02</span>
+      <p>Valuación especializada del vehículo</p>
+    </div>
+    <div>
+      <span>03</span>
+      <p>Modalidades con resguardo o sin dejarlo</p>
+    </div>
+    <div>
+      <span>04</span>
+      <p>Atención privada y proceso documentado</p>
+    </div>
+  </section>
+
   <!-- QUÉ ES -->
   <section class="content-section">
     <div class="section-inner two-col">
@@ -406,6 +425,30 @@ const schema = [
   }
   .btn-ghost:hover { color: var(--white); }
 
+  .signal-bar {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1px solid var(--line);
+  }
+  .signal-bar div {
+    min-height: 96px;
+    padding: 22px clamp(24px, 3vw, 48px);
+    border-right: 1px solid var(--line);
+  }
+  .signal-bar div:last-child { border-right: 0; }
+  .signal-bar span {
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    color: rgba(1, 254, 74, 0.5);
+  }
+  .signal-bar p {
+    margin-top: 16px;
+    font-size: 12px;
+    line-height: 1.55;
+    color: rgba(168,168,168,0.62);
+  }
+
   .content-section { border-bottom: 1px solid var(--line); }
   .section-inner { max-width: 1280px; margin: 0 auto; padding: 96px 64px; }
   .section-inner.two-col { display: grid; grid-template-columns: 1fr 1.4fr; gap: 80px; align-items: start; }
@@ -440,6 +483,9 @@ const schema = [
   .req-item p { font-size: 13px; color: rgba(168,168,168,0.6); line-height: 1.6; }
 
   @media (max-width: 1024px) {
+    .signal-bar { grid-template-columns: 1fr 1fr; }
+    .signal-bar div:nth-child(2) { border-right: 0; }
+    .signal-bar div:nth-child(-n + 2) { border-bottom: 1px solid var(--line); }
     .steps-grid { grid-template-columns: repeat(2,1fr); }
     .ventajas-grid { grid-template-columns: repeat(2,1fr); }
   }
@@ -451,6 +497,13 @@ const schema = [
     .hero-actions { flex-direction: column; align-items: stretch; gap: 14px; }
     .btn-primary { width: 100%; padding: 16px 24px; }
     .btn-ghost { display: inline-flex; align-items: center; min-height: 44px; }
+    .signal-bar { grid-template-columns: 1fr; }
+    .signal-bar div {
+      min-height: 92px;
+      border-right: 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .signal-bar div:last-child { border-bottom: 0; }
     .modal-card, .step, .ventaja { padding: 36px 24px; }
     .section-inner.two-col { grid-template-columns: 1fr; gap: 40px; }
     .steps-grid, .modal-grid, .ventajas-grid { grid-template-columns: 1fr; }

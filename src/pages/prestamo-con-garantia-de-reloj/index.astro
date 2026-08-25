@@ -66,6 +66,15 @@ const schema = [
   <Nav context="watch" />
   <main>
     <section class="watch-hero">
+      <img
+        class="watch-hero__background"
+        src="/assets/images/prestamo-reloj-lujo-hero.webp"
+        alt="Reloj cronógrafo de lujo negro y dorado sobre mármol oscuro"
+        width="1776"
+        height="886"
+        fetchpriority="high"
+        decoding="async"
+      />
       <div class="watch-hero__copy">
         <p class="eyebrow">ACCESO PILOTO · RELOJES DE LUJO · INTERLOMAS</p>
         <h1>Tu reloj puede darte liquidez sin dejar de ser tuyo.</h1>
@@ -97,24 +106,6 @@ const schema = [
           Atención directa con Ramon Pando, fundador de SWIP. Cupo limitado; la
           evaluación no constituye una oferta de crédito ni garantiza aprobación.
         </p>
-      </div>
-
-      <div class="watch-visual" aria-hidden="true">
-        <div class="watch-strap watch-strap--top"></div>
-        <div class="watch-case">
-          <div class="watch-crown"></div>
-          <div class="watch-dial">
-            <span class="marker marker--12"></span>
-            <span class="marker marker--3"></span>
-            <span class="marker marker--6"></span>
-            <span class="marker marker--9"></span>
-            <span class="hand hand--hour"></span>
-            <span class="hand hand--minute"></span>
-            <span class="watch-pin"></span>
-          </div>
-        </div>
-        <div class="watch-strap watch-strap--bottom"></div>
-        <p class="visual-caption">VALUACIÓN · AUTENTICIDAD · LIQUIDEZ</p>
       </div>
     </section>
 
@@ -381,20 +372,50 @@ const schema = [
   }
 
   .watch-hero {
+    position: relative;
     width: 100%;
     min-height: 760px;
     max-width: 1440px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1.08fr 0.92fr;
+    overflow: hidden;
     border-left: 1px solid var(--line);
     border-right: 1px solid var(--line);
     border-bottom: 1px solid var(--line);
+    background: #070707;
+  }
+
+  .watch-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+      90deg,
+      rgba(4, 4, 4, 0.98) 0%,
+      rgba(4, 4, 4, 0.91) 38%,
+      rgba(4, 4, 4, 0.44) 62%,
+      rgba(4, 4, 4, 0.08) 100%
+    );
+  }
+
+  .watch-hero__background {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center right;
   }
 
   .watch-hero__copy {
+    position: relative;
+    z-index: 2;
     width: 100%;
+    max-width: 810px;
     min-width: 0;
+    min-height: 760px;
     padding: 112px 72px 96px;
     display: flex;
     flex-direction: column;
@@ -485,124 +506,6 @@ const schema = [
     font-size: 11px;
     line-height: 1.7;
     color: rgba(168, 168, 168, 0.42);
-  }
-
-  .watch-visual {
-    position: relative;
-    min-height: 100%;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background:
-      radial-gradient(circle at 50% 46%, rgba(255, 255, 255, 0.09), transparent 34%),
-      linear-gradient(135deg, rgba(255, 255, 255, 0.025), transparent 58%);
-    border-left: 1px solid var(--line);
-  }
-
-  .watch-case {
-    position: relative;
-    z-index: 2;
-    width: min(31vw, 390px);
-    aspect-ratio: 1;
-    padding: 18px;
-    border: 1px solid rgba(255, 255, 255, 0.34);
-    border-radius: 50%;
-    box-shadow:
-      0 0 0 10px rgba(255, 255, 255, 0.025),
-      0 40px 100px rgba(0, 0, 0, 0.55),
-      inset 0 0 40px rgba(255, 255, 255, 0.025);
-  }
-
-  .watch-dial {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    background:
-      radial-gradient(circle, #171717 0 4%, transparent 4.5%),
-      radial-gradient(circle at 40% 35%, rgba(255, 255, 255, 0.07), transparent 36%),
-      #0b0b0b;
-  }
-
-  .watch-crown {
-    position: absolute;
-    z-index: -1;
-    right: -36px;
-    top: 43%;
-    width: 35px;
-    height: 54px;
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    border-radius: 0 8px 8px 0;
-  }
-
-  .watch-strap {
-    position: absolute;
-    left: 50%;
-    width: min(18vw, 210px);
-    height: 44%;
-    transform: translateX(-50%);
-    border-left: 1px solid rgba(255, 255, 255, 0.14);
-    border-right: 1px solid rgba(255, 255, 255, 0.14);
-    background: linear-gradient(90deg, #0b0b0b, #161616 50%, #0b0b0b);
-  }
-
-  .watch-strap--top { top: -20%; }
-  .watch-strap--bottom { bottom: -20%; }
-
-  .marker,
-  .hand,
-  .watch-pin {
-    position: absolute;
-    display: block;
-    background: rgba(255, 255, 255, 0.7);
-  }
-
-  .marker--12,
-  .marker--6 {
-    width: 2px;
-    height: 20px;
-    left: calc(50% - 1px);
-  }
-
-  .marker--12 { top: 8%; }
-  .marker--6 { bottom: 8%; }
-
-  .marker--3,
-  .marker--9 {
-    width: 20px;
-    height: 2px;
-    top: calc(50% - 1px);
-  }
-
-  .marker--3 { right: 8%; }
-  .marker--9 { left: 8%; }
-
-  .hand {
-    left: 50%;
-    bottom: 50%;
-    width: 2px;
-    transform-origin: bottom center;
-  }
-
-  .hand--hour { height: 26%; transform: rotate(307deg); }
-  .hand--minute { height: 37%; transform: rotate(47deg); background: rgba(1, 254, 74, 0.72); }
-
-  .watch-pin {
-    width: 9px;
-    height: 9px;
-    left: calc(50% - 4.5px);
-    top: calc(50% - 4.5px);
-    border-radius: 50%;
-  }
-
-  .visual-caption {
-    position: absolute;
-    bottom: 34px;
-    font-size: 8px;
-    letter-spacing: 0.42em;
-    color: rgba(168, 168, 168, 0.25);
   }
 
   .signal-bar {
@@ -865,11 +768,15 @@ const schema = [
   }
 
   @media (max-width: 1024px) {
-    .watch-hero { grid-template-columns: 1fr; }
     .watch-hero__copy { padding: 88px 48px 70px; }
-    .watch-visual { min-height: 560px; border-left: 0; border-top: 1px solid var(--line); }
-    .watch-case { width: 340px; }
-    .watch-strap { width: 190px; }
+    .watch-hero::after {
+      background: linear-gradient(
+        90deg,
+        rgba(4, 4, 4, 0.97) 0%,
+        rgba(4, 4, 4, 0.88) 52%,
+        rgba(4, 4, 4, 0.35) 100%
+      );
+    }
     .signal-bar { grid-template-columns: 1fr 1fr; }
     .signal-bar div:nth-child(2) { border-right: 0; }
     .signal-bar div:nth-child(-n + 2) { border-bottom: 1px solid var(--line); }
@@ -881,14 +788,18 @@ const schema = [
 
   @media (max-width: 700px) {
     main { padding-top: 61px; }
-    .watch-hero__copy { padding: 66px 24px 58px; }
+    .watch-hero { min-height: 760px; }
+    .watch-hero::after {
+      background:
+        linear-gradient(180deg, rgba(4, 4, 4, 0.5) 0%, rgba(4, 4, 4, 0.78) 74%, rgba(4, 4, 4, 0.94) 100%),
+        linear-gradient(90deg, rgba(4, 4, 4, 0.62) 0%, rgba(4, 4, 4, 0.14) 100%);
+    }
+    .watch-hero__background { object-position: 69% center; }
+    .watch-hero__copy { min-height: 760px; padding: 66px 24px 58px; }
     .watch-hero h1 { font-size: clamp(46px, 14vw, 66px); }
     .hero-body { font-size: 15px; }
     .hero-actions { flex-direction: column; }
     .btn-primary, .btn-ghost { width: 100%; justify-content: center; }
-    .watch-visual { min-height: 430px; }
-    .watch-case { width: min(74vw, 310px); }
-    .watch-strap { width: min(42vw, 170px); }
     .signal-bar { grid-template-columns: 1fr; }
     .signal-bar div { min-height: 92px; border-right: 0; border-bottom: 1px solid var(--line); }
     .signal-bar div:last-child { border-bottom: 0; }

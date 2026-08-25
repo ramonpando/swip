@@ -84,6 +84,15 @@ const schema = [
 
   <!-- HERO -->
   <section class="page-hero">
+    <img
+      class="hero-background"
+      src="/assets/images/prestamo-garantia-auto-hero.webp"
+      alt="Sedán de lujo negro en un entorno premium"
+      width="1706"
+      height="922"
+      fetchpriority="high"
+      decoding="async"
+    />
     <div class="hero-inner">
       <p class="eyebrow">PRÉSTAMO CON GARANTÍA DE AUTO · MÉXICO</p>
       <h1 class="hero-title">Préstamo con<br />garantía de auto.</h1>
@@ -311,13 +320,40 @@ const schema = [
 
 <style>
   .page-hero {
+    position: relative;
+    overflow: hidden;
     border-bottom: 1px solid var(--line);
-    background: #0f0f0f;
+    background: #070707;
+  }
+  .page-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg, rgba(3,3,3,0.98) 0%, rgba(3,3,3,0.87) 38%, rgba(3,3,3,0.24) 65%, rgba(3,3,3,0) 100%);
+    pointer-events: none;
+  }
+  .hero-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center right;
   }
   .hero-inner {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 620px;
     max-width: 1280px;
     margin: 0 auto;
     padding: 96px 64px 80px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
   }
   .eyebrow {
     font-size: 9px;
@@ -327,6 +363,7 @@ const schema = [
     margin-bottom: 28px;
   }
   .hero-title {
+    width: 100%;
     font-size: clamp(48px, 5.5vw, 80px);
     font-weight: 300;
     color: var(--white);
@@ -335,6 +372,7 @@ const schema = [
     margin-bottom: 24px;
   }
   .hero-body {
+    width: 100%;
     max-width: 560px;
     font-size: 15px;
     color: rgba(168,168,168,0.8);
@@ -394,7 +432,9 @@ const schema = [
     .ventajas-grid { grid-template-columns: repeat(2,1fr); }
   }
   @media (max-width: 768px) {
-    .hero-inner { padding: 64px 24px; }
+    .page-hero::after { background: linear-gradient(90deg, rgba(3,3,3,0.96) 0%, rgba(3,3,3,0.84) 62%, rgba(3,3,3,0.5) 100%); }
+    .hero-background { object-position: 65% center; }
+    .hero-inner { min-height: 680px; padding: 72px 24px 64px; }
     .section-inner { padding: 64px 24px; }
     .hero-actions { flex-direction: column; align-items: stretch; gap: 14px; }
     .btn-primary { width: 100%; padding: 16px 24px; }

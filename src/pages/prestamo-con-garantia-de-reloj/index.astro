@@ -4,7 +4,7 @@ import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
 
 const WHATSAPP_NUMBER = '5215542317035';
-const WHATSAPP = `https://wa.me/${WHATSAPP_NUMBER}?text=Hola%20Ramon%2C%20vi%20el%20piloto%20de%20relojes%20de%20SWIP%20y%20quiero%20solicitar%20una%20evaluaci%C3%B3n%20privada`;
+const WHATSAPP = `https://wa.me/${WHATSAPP_NUMBER}?text=Hola%2C%20vi%20el%20piloto%20de%20relojes%20de%20SWIP%20y%20quiero%20solicitar%20una%20evaluaci%C3%B3n%20privada`;
 
 const faqs = [
   {
@@ -103,8 +103,8 @@ const schema = [
           </a>
         </div>
         <p class="pilot-note">
-          Atención directa con Ramon Pando, fundador de SWIP. Cupo limitado; la
-          evaluación no constituye una oferta de crédito ni garantiza aprobación.
+          Atención privada y personalizada. Cupo limitado; la evaluación no
+          constituye una oferta de crédito ni garantiza aprobación.
         </p>
       </div>
     </section>
@@ -217,7 +217,7 @@ const schema = [
         <h2>Cuéntanos qué reloj tienes.</h2>
         <p>
           Completa los datos esenciales. Al continuar abriremos WhatsApp con tu
-          información. Ramon atenderá personalmente tu solicitud y te indicará qué
+          información. El equipo de SWIP revisará tu solicitud y te indicará qué
           fotografías compartir.
         </p>
         <ul>
@@ -330,7 +330,7 @@ const schema = [
       event.preventDefault();
       const data = new FormData(form);
       const message = [
-        'Hola Ramon, vi el piloto de relojes de SWIP y quiero solicitar una evaluación privada.',
+        'Hola, vi el piloto de relojes de SWIP y quiero solicitar una evaluación privada.',
         '',
         'Origen: landing de relojes',
         `Nombre: ${data.get('nombre')}`,

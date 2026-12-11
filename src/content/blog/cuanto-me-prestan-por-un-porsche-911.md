@@ -9,6 +9,8 @@ draft: false
 
 Por un Porsche 911, el rango orientativo de préstamo va de $550,000 a $4,000,000 MXN. La versión es el factor principal: un Carrera base y un GT3 RS del mismo año pueden tener valores muy diferentes. También influyen el kilometraje, el historial de servicio, los opcionales y la condición real.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 SWIP realiza [préstamos con garantía de autos exóticos](/prestamo-con-garantia-de-autos-exoticos/) y de [lujo](/prestamo-con-garantia-de-autos-de-lujo/) con valuación específica para cada versión del 911. A continuación puedes comparar rangos y entender qué determina cuánto te pueden prestar por el vehículo.
 
 ## La familia 911: por qué la versión importa más que en casi cualquier otro auto

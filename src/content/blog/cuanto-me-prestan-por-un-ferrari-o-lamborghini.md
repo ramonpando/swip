@@ -9,6 +9,8 @@ draft: false
 
 Por un Ferrari o Lamborghini en buen estado con documentación completa, el rango real de préstamo en SWIP va de **$800,000 a $5,000,000 MXN**, dependiendo del modelo, año, kilometraje y configuración. Estos vehículos no se valúan con tablas genéricas — su valor de mercado se determina con referencias especializadas y revisión física directa.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 El monto final puede variar significativamente entre dos unidades del mismo modelo y año si una tiene historial de servicio en agencia autorizada y la otra no. En [préstamos con garantía de autos exóticos](/prestamo-con-garantia-de-autos-exoticos/) esa diferencia puede ser de cientos de miles de pesos.
 
 ## De qué depende el monto
@@ -29,7 +31,7 @@ Ambas marcas son exóticos de primer nivel, pero tienen dinámicas de mercado di
 
 **Ferrari** tiende a mantener valor con mayor consistencia en modelos de producción limitada. El historial de servicio certificado por Ferrari tiene un peso muy alto en la valuación porque el comprador secundario lo exige. Una unidad sin Carnet puede valer considerablemente menos que una equivalente con historial completo.
 
-**Lamborghini** tiene en el Urus su modelo de mayor volumen y liquidez en México. Por ser una SUV, su mercado secundario es más activo que el de los modelos deportivos de piso bajo, lo que puede facilitar la valuación. Los Huracán y Aventador tienen menor liquidez de reventa local, lo que el valuador considera en la estructura del préstamo.
+**Lamborghini** tiene en el Urus su modelo de mayor volumen y liquidez en México ([cuánto prestan por un Lamborghini Urus](/blog/cuanto-me-prestan-por-un-lamborghini-urus/)). Por ser una SUV, su mercado secundario es más activo que el de los modelos deportivos de piso bajo, lo que puede facilitar la valuación. Los Huracán y Aventador tienen menor liquidez de reventa local, lo que el valuador considera en la estructura del préstamo.
 
 ## Qué modalidad conviene para un exótico
 

@@ -10,6 +10,8 @@ draft: false
 
 Por una Tahoe blindada en buenas condiciones, SWIP puede ofrecer entre $600,000 y $1,200,000 MXN. El rango exacto depende del año, la versión (Premier, Z71, RST, High Country), el nivel de blindaje instalado y el estado general del vehículo. Al igual que con cualquier blindado, la valuación separa el valor del vehículo base del componente de blindaje — que es lo que permite un monto justo.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 En SWIP hacemos [préstamos con garantía de autos blindados](/prestamo-con-garantia-de-autos-blindados/) con criterios específicos para el segmento. La Tahoe blindada es uno de los vehículos más frecuentes en operaciones de este tipo.
 
 ## Suburban vs. Tahoe blindada: ¿cuál genera más monto?

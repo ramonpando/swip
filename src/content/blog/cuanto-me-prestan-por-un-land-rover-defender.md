@@ -9,6 +9,8 @@ draft: false
 
 Por un Land Rover Defender en buenas condiciones, SWIP puede ofrecer entre $500,000 y $2,200,000 MXN. El rango depende de la carrocería (90, 110 o 130), la versión y el año — un Defender 110 V8 de 2022 y un Defender 90 S de 2021 son activos con diferencias de valor importantes aunque pertenezcan a la misma familia. La valuación especializada en domicilio que hace SWIP permite establecer el monto que realmente corresponde a tu vehículo.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 En SWIP hacemos [préstamos con garantía de SUVs premium](/prestamo-con-garantia-de-autos-de-lujo/) con atención en CDMX y Querétaro, sin buró de crédito y depósito en menos de 24 horas. Este artículo explica los rangos y los factores que determinan el monto para cada versión del Defender.
 
 ## La familia Defender (2020+): carrocería y versión importan

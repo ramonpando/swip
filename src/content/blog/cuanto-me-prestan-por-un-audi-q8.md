@@ -12,6 +12,8 @@ draft: false
 
 Por un Audi Q8 en buenas condiciones, SWIP puede ofrecer entre $400,000 y $1,800,000 MXN. El rango varía significativamente dependiendo de si se trata de un Q8 Premium, un Q8 Quattro versión alta o un RS Q8 — la versión de alto rendimiento puede valer el doble que la base del mismo año. La valuación especializada que hace SWIP distingue estas diferencias con precisión, algo que las casas de empeño convencionales no hacen.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 En SWIP hacemos [préstamos con garantía de autos de lujo](/prestamo-con-garantia-de-autos-de-lujo/) con atención en domicilio en CDMX y Querétaro. Para comparar requisitos, costos y modalidades, consulta [empeño de autos](/empeno-de-autos/). Este artículo explica los rangos y qué factores determinan el monto para tu Q8.
 
 ## La familia Q8: por qué la versión importa

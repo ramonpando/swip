@@ -12,6 +12,8 @@ draft: false
 
 Un auto blindado puede respaldar un préstamo cuando el vehículo base es elegible y la instalación puede revisarse física y documentalmente. El costo original del blindaje no se suma de manera automática: el monto depende del valor actual del auto, la trazabilidad de la instalación, su condición y las referencias comparables disponibles.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 En SWIP, los [préstamos con garantía de autos blindados](/prestamo-con-garantia-de-autos-blindados/) pueden estructurarse dentro del rango general de **$90,000 a $5,000,000 MXN**. En la práctica, cada caso se filtra por elegibilidad y el monto final se determina después de la revisión física y documental; el rango no constituye aprobación ni oferta.
 
 ## De qué depende el monto

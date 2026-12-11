@@ -12,6 +12,8 @@ draft: false
 
 SWIP puede evaluar una Cadillac Escalade estándar o blindada como garantía vehicular. El monto depende primero del valor del vehículo base: año, versión, kilometraje, historial de servicio y condición. Si tiene blindaje, también se revisan el nivel, la armadora, la antigüedad y la documentación.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 En una Escalade blindada nivel III en buenas condiciones, los rangos orientativos pueden ir de $900,000 a $1,800,000 MXN para modelos recientes. Una Escalade sin blindaje también puede aplicar: se valúa como [auto de lujo](/prestamo-con-garantia-de-autos-de-lujo/), sin exigir documentación de blindaje. Si la unidad está protegida, usamos una [valuación especializada para autos blindados](/prestamo-con-garantia-de-autos-blindados/). Consulta [empeño de autos](/empeno-de-autos/) para comparar las modalidades y condiciones generales.
 
 ## Escalade estándar o blindada: ambas pueden aplicar
@@ -21,6 +23,8 @@ El blindaje no es un requisito para solicitar un préstamo. Una Escalade estánd
 Los rangos de la siguiente tabla corresponden a unidades blindadas. Para una Escalade sin blindaje, el estimado se calcula con las referencias de mercado de su año y versión específicas.
 
 ## Por qué la Escalade genera montos más altos que la Suburban y Tahoe
+
+Si tienes una de esas dos camionetas, revisa [cuánto prestan por una Suburban blindada](/blog/cuanto-me-prestan-por-una-suburban-blindada/) o [por una Tahoe blindada](/blog/cuanto-me-prestan-por-una-tahoe-blindada/).
 
 La diferencia en monto de préstamo entre una Escalade y sus contrapartes de la misma plataforma viene principalmente del valor base:
 

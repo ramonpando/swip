@@ -12,6 +12,8 @@ draft: false
 
 El valor de un Porsche Cayenne usado cambia de forma importante según la versión, el año y la condición. Como referencia interna de SWIP, un caso elegible puede ubicarse aproximadamente entre **$400,000 y $2,500,000 MXN**. Este rango no es una oferta ni sustituye la valuación física: el monto final también depende del kilometraje, historial, documentación y demanda observable de la unidad concreta.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 SWIP distingue cada versión con una valuación especializada, en lugar de aplicar una tabla genérica. Ofrecemos [préstamos con garantía de autos de lujo](/prestamo-con-garantia-de-autos-de-lujo/) con valuación a domicilio en CDMX y Querétaro. La página de [empeño de autos](/empeno-de-autos/) explica el proceso, las modalidades y los requisitos generales. A continuación puedes comparar los rangos y factores que determinan cuánto te pueden prestar por tu Cayenne.
 
 ## Precio de un Porsche Cayenne nuevo como referencia

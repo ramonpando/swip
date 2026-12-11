@@ -12,6 +12,8 @@ draft: false
 
 Por una Mercedes-AMG G63 elegible, la referencia interna de SWIP va aproximadamente de **$1,000,000 a $3,000,000 MXN**. No es una oferta garantizada: el monto cambia según el año, kilometraje, historial de servicio, equipamiento, documentación, condición y referencias de mercado disponibles para la unidad concreta.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 La G63 conserva mejor su valor que muchos vehículos del segmento premium y requiere una valuación específica por versión. En SWIP hacemos [préstamos con garantía de autos de lujo](/prestamo-con-garantia-de-autos-de-lujo/) y revisamos el vehículo real antes de emitir una oferta formal. La guía de [empeño de autos](/empeno-de-autos/) concentra las modalidades, requisitos, costos y cobertura. A continuación puedes comparar rangos por año y los factores que más afectan el monto.
 
 ## Por qué una G63 necesita valuación específica

@@ -74,6 +74,8 @@ Antes de elegir, conviene saber al menos estos tres puntos:
 2. **El monto que necesitas** — si necesitas $200,000 MXN y tu auto vale $2M MXN, cualquier opción puede funcionar; si necesitas $800,000 MXN, la valuación correcta importa mucho más
 3. **Si necesitas seguir usando el auto** — esto define la modalidad antes de avanzar
 
+Para comparar dos ofertas punto por punto (cantidad neta, costo total, contrato y custodia), usa la guía [préstamo con garantía vs. empeño de autos](/blog/prestamo-con-garantia-vs-empeno-de-autos/).
+
 Si quieres entender el proceso completo antes de pedir una valuación, revisa [cómo funciona SWIP](/como-funciona/) y los [requisitos para iniciar](/requisitos/).
 
 ## Preguntas frecuentes

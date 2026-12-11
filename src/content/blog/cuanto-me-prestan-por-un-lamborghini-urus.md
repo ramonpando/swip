@@ -9,6 +9,8 @@ draft: false
 
 Por un Lamborghini Urus, el rango orientativo de préstamo va de $900,000 a $3,000,000 MXN. El monto depende del año, la versión —Urus estándar, S o Performante—, el kilometraje, la configuración de fábrica, el historial de servicio y la condición real.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 SWIP realiza [préstamos con garantía de autos exóticos](/prestamo-con-garantia-de-autos-exoticos/) y de [lujo](/prestamo-con-garantia-de-autos-de-lujo/) con valuación especializada. El Urus combina el mercado de un Lamborghini con la demanda de una SUV de alto valor. A continuación puedes comparar rangos por versión y los factores que más afectan la valuación.
 
 ## Por qué el Urus tiene uno de los mejores valores de retención del segmento

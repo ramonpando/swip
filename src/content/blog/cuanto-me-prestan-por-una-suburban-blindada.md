@@ -10,6 +10,8 @@ draft: false
 
 SWIP puede evaluar una Chevrolet Suburban estándar o blindada como garantía vehicular. El monto depende primero del año, la versión, el kilometraje, el historial de servicio y la condición. Si tiene blindaje, también se revisan el nivel, la armadora, la antigüedad y la documentación.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 En una Suburban blindada en buenas condiciones, los rangos orientativos pueden ir de $700,000 a $1,500,000 MXN para modelos recientes. Una Suburban sin blindaje también puede aplicar dentro de los [vehículos de alto valor que acepta SWIP](/vehiculos-que-aceptamos/). Si está protegida, usamos una [valuación especializada para autos blindados](/prestamo-con-garantia-de-autos-blindados/). La operación general se explica en [empeño de autos](/empeno-de-autos/).
 
 ## Suburban estándar o blindada: ambas pueden aplicar

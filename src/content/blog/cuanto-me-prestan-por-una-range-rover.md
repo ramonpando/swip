@@ -10,6 +10,8 @@ draft: false
 
 Por una Range Rover en buenas condiciones, SWIP puede ofrecer entre $600,000 y $1,800,000 MXN. El rango exacto depende del año, la versión (Vogue, Autobiography, SVAutobiography, LWB), el kilometraje y el estado del vehículo. La Range Rover tiene una de las mejores relaciones valor/prestación del segmento de lujo en México — lo que la hace un activo sólido para una operación de garantía vehicular.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 En SWIP hacemos [préstamos con garantía de autos de lujo](/prestamo-con-garantia-de-autos-de-lujo/) con valuación especializada que considera versión, equipamiento y estado real. Si quieres comparar modalidades, requisitos y costos, consulta la guía principal de [empeño de autos](/empeno-de-autos/).
 
 ## Por qué la Range Rover es un activo sólido para garantía

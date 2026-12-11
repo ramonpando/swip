@@ -12,6 +12,8 @@ draft: false
 
 Por un Ferrari F8 en buenas condiciones, SWIP puede ofrecer entre $1,500,000 y $3,500,000 MXN. Por un Ferrari 488, entre $1,200,000 y $2,800,000 MXN. El rango exacto depende de la versión (GTB, Spider, Tributo, Spider Tributo, Pista), el kilometraje y el estado del vehículo. La valuación de un Ferrari requiere referencias del mercado internacional — no hay tabla genérica que funcione para este activo.
 
+Para entender qué determina el monto en cualquier vehículo, revisa la guía [cuánto te prestan por tu auto en México](/blog/cuanto-te-prestan-por-tu-auto-en-mexico/).
+
 En SWIP hacemos [préstamos con garantía de autos exóticos](/prestamo-con-garantia-de-autos-exoticos/) con valuación especializada en el segmento superdeportivo. Este artículo explica los rangos y lo que determina el monto para las familias 488 y F8.
 
 ## Ferrari 488 vs. Ferrari F8: diferencias en valor

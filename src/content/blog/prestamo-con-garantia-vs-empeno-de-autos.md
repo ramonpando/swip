@@ -81,7 +81,7 @@ El cliente conserva el uso del vehículo sujeto a las condiciones de la operaci�
 
 Aquí debes revisar las obligaciones de seguro, uso, ubicación, mantenimiento y cualquier restricción incluida en el contrato. La explicación completa está en [préstamo con garantía de auto sin dejarlo](/prestamo-con-garantia-de-auto-sin-dejarlo/).
 
-Si necesitas comparar ambas rutas específicamente para un vehículo premium, consulta [con resguardo o sin dejarlo para un auto de lujo](/blog/con-resguardo-o-sin-dejarlo-para-auto-de-lujo/).
+Si tu vehículo es de lujo, revisa también [por qué el empeño tradicional suele subvaluar autos premium](/blog/empeno-de-autos-de-lujo-vs-prestamo-con-garantia/). Si necesitas comparar ambas rutas específicamente para un vehículo premium, consulta [con resguardo o sin dejarlo para un auto de lujo](/blog/con-resguardo-o-sin-dejarlo-para-auto-de-lujo/).
 
 ## Cómo comparar el costo sin confundirte
 

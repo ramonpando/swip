@@ -32,6 +32,7 @@ export default defineConfig({
         '/aviso-de-privacidad/',
         '/terminos-de-uso/',
         '/cotizar/',
+        '/adelanto-venta-auto/',
       ].some((path) => page.includes(path)),
       serialize(item) {
         const pathname = new URL(item.url).pathname;

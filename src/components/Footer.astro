@@ -1,26 +1,33 @@
 ---
 export interface Props {
-  context?: 'vehicle' | 'watch' | 'community';
+  context?: 'vehicle' | 'watch' | 'community' | 'saleAdvance';
 }
 
 const { context = 'vehicle' } = Astro.props;
 const isWatch = context === 'watch';
 const isCommunity = context === 'community';
-const preserveMessage = isWatch || isCommunity;
-const WHATSAPP = isCommunity
+const isSaleAdvance = context === 'saleAdvance';
+const preserveMessage = isWatch || isCommunity || isSaleAdvance;
+const WHATSAPP = isSaleAdvance
+  ? 'https://wa.me/5215554055089?text=Hola%2C%20quiero%20saber%20si%20mi%20auto%20aplica%20para%20un%20adelanto%20mientras%20se%20vende'
+  : isCommunity
   ? 'https://wa.me/5215542317035?text=Hola%20Ramon%2C%20quiero%20solicitar%20consideraci%C3%B3n%20para%20Sociedad%2052'
   : isWatch
     ? 'https://wa.me/5215542317035?text=Hola%2C%20vi%20el%20piloto%20de%20relojes%20de%20SWIP%20y%20quiero%20solicitar%20una%20evaluaci%C3%B3n%20privada'
     : 'https://wa.me/5215554055089?text=Hola%2C%20quiero%20solicitar%20una%20evaluaci%C3%B3n%20de%20mi%20veh%C3%ADculo';
-const brandLine1 = isCommunity ? 'Sociedad 52' : 'Liquidez inteligente';
+const brandLine1 = isCommunity ? 'Sociedad 52' : isSaleAdvance ? 'Liquidez mientras vendes' : 'Liquidez inteligente';
 const brandLine2 = isCommunity
   ? 'Conexiones con criterio.'
+  : isSaleAdvance
+    ? 'Sin venderle tu auto a SWIP.'
   : isWatch
     ? 'Con respaldo en activos premium.'
     : 'Con respaldo en tu auto.';
 const contactNumber = isCommunity || isWatch ? '55 4231 7035' : '55 5405 5089';
 const contactHref = isCommunity || isWatch ? 'tel:+525542317035' : 'tel:+525554055089';
-const contactCta = isCommunity
+const contactCta = isSaleAdvance
+  ? 'Evaluar mi auto'
+  : isCommunity
   ? 'Iniciar evaluación'
   : isWatch
     ? 'Evalúa tu reloj'
@@ -42,6 +49,7 @@ const contactCta = isCommunity
       <p class="col-title">Activos y servicios</p>
       <a href="/empeno-de-autos/">Empeño de autos</a>
       <a href="/prestamo-con-garantia-de-auto/">Préstamo con garantía de auto</a>
+      <a href="/adelanto-venta-auto/">Adelanto para venta de auto · Piloto</a>
       <a href="/prestamo-con-garantia-de-auto-sin-dejarlo/">Sin dejarlo</a>
       <a href="/prestamo-con-garantia-de-auto-con-resguardo/">Con resguardo</a>
       <a href="/prestamo-con-garantia-de-autos-de-lujo/">Autos de lujo</a>

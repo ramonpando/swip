@@ -17,6 +17,16 @@
       "permanent": true
     },
     {
+      "source": "/cuanto-me-prestan-por-un-auto-blindado/",
+      "destination": "/blog/cuanto-me-prestan-por-un-auto-blindado/",
+      "permanent": true
+    },
+    {
+      "source": "/como-se-valua-un-auto-blindado/",
+      "destination": "/blog/como-se-valua-un-auto-blindado/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {

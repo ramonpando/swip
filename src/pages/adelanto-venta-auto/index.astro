@@ -1,0 +1,367 @@
+---
+import Base from '../../layouts/Base.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+
+const WHATSAPP_NUMBER = '5215554055089';
+const WHATSAPP = `https://wa.me/${WHATSAPP_NUMBER}?text=Hola%2C%20quiero%20saber%20si%20mi%20auto%20aplica%20para%20un%20adelanto%20mientras%20se%20vende`;
+
+const faqs = [
+  {
+    q: '¿Swip compra mi vehículo?',
+    a: 'No. Swip nunca compra tu vehículo. Si la operación avanza, recibes un adelanto mientras Swip te ayuda con la comercialización. La venta se realiza posteriormente con un comprador final.',
+  },
+  {
+    q: '¿El adelanto siempre es de 65%?',
+    a: 'No. Alrededor de 65% del precio publicado es únicamente una referencia inicial. El monto definitivo depende del valor libro, la revisión física, la documentación, el estado del vehículo y las condiciones de la propuesta.',
+  },
+  {
+    q: '¿Qué necesito para solicitar una evaluación?',
+    a: 'Tus datos de contacto, la publicación del vehículo, marca, modelo, año, kilometraje, precio publicado y documentación completa. Después coordinamos la revisión de la unidad y su expediente.',
+  },
+  {
+    q: '¿Qué vehículos están considerando durante el piloto?',
+    a: 'Inicialmente evaluamos autos recientes de valor medio o alto, con kilometraje razonable y documentación completa, publicados para venta en CDMX o Estado de México. Cada caso se revisa individualmente.',
+  },
+  {
+    q: '¿Solicitar información me compromete a aceptar?',
+    a: 'No. Primero revisamos el caso y presentamos una propuesta formal. Tú conoces las condiciones antes de decidir si quieres continuar.',
+  },
+  {
+    q: '¿Qué sucede cuando se vende el auto?',
+    a: 'La venta al comprador final y la liquidación de la operación se realizan conforme a la propuesta y al contrato aceptado. Las condiciones se explican por escrito antes de entregar cualquier adelanto.',
+  },
+];
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: 'Adelanto para la venta de tu auto — SWIP',
+    description: 'Solicita una evaluación para recibir un adelanto mientras vendes tu auto. Swip nunca compra tu vehículo.',
+    url: 'https://swip.mx/adelanto-venta-auto/',
+    inLanguage: 'es-MX',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: { '@type': 'Answer', text: faq.a },
+    })),
+  },
+];
+---
+
+<Base
+  title="Adelanto para la Venta de tu Auto | SWIP"
+  description="Recibe un adelanto mientras vendes tu auto y deja que SWIP te ayude con la comercialización. SWIP nunca compra tu vehículo. Sujeto a evaluación."
+  noindex={true}
+  schema={schema}
+  disableChatWidget={true}
+>
+  <Fragment slot="head">
+    <link rel="preload" as="image" href="/assets/images/hero.webp" type="image/webp" fetchpriority="high" />
+  </Fragment>
+
+  <Nav context="saleAdvance" />
+  <main>
+    <section class="sale-hero">
+      <img
+        class="sale-hero__background"
+        src="/assets/images/hero.webp"
+        alt="Automóvil premium listo para ponerse a la venta"
+        width="1168"
+        height="784"
+        fetchpriority="high"
+        decoding="async"
+      />
+      <div class="sale-hero__copy">
+        <p class="eyebrow">PROGRAMA PILOTO · CDMX Y ESTADO DE MÉXICO</p>
+        <h1>Recibe un adelanto mientras vendes tu auto.</h1>
+        <p class="hero-body">
+          Convierte parte del valor de tu vehículo en liquidez sin tener que
+          rematarlo. Swip evalúa tu auto, presenta una propuesta y te ayuda a
+          venderlo a un comprador final.
+        </p>
+        <p class="ownership-note"><strong>Swip nunca compra tu vehículo.</strong> Tú no se lo vendes a Swip.</p>
+        <div class="hero-actions">
+          <a href="#evaluacion" class="btn-primary" data-cta="sale_hero_form">Conocer si mi auto aplica</a>
+          <a href="#como-funciona" class="btn-ghost" data-cta="sale_hero_process">Ver cómo funciona →</a>
+        </div>
+        <p class="pilot-note">
+          El adelanto puede aproximarse a 65% del precio publicado. Es una referencia,
+          no una cantidad garantizada; la propuesta final está sujeta a revisión.
+        </p>
+      </div>
+    </section>
+
+    <section class="signal-bar" aria-label="Aspectos principales del adelanto">
+      <div><span>01</span><p>Liquidez antes de encontrar al comprador final</p></div>
+      <div><span>02</span><p>Apoyo de Swip durante la comercialización</p></div>
+      <div><span>03</span><p>Propuesta clara antes de comprometerte</p></div>
+      <div><span>04</span><p>Tu auto nunca se vende a Swip</p></div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-inner two-col">
+        <div>
+          <p class="section-eyebrow">EL PROBLEMA</p>
+          <h2>Necesitar dinero hoy no debería obligarte a rematar tu auto.</h2>
+        </div>
+        <div class="section-copy">
+          <p>
+            Vender un automóvil puede tomar semanas. Mientras aparece el comprador
+            correcto, llegan ofertas bajas, mensajes poco serios y citas que no avanzan.
+          </p>
+          <p>
+            El adelanto de Swip busca darte margen para vender con menos presión:
+            recibes parte del valor antes de cerrar la venta y cuentas con apoyo para
+            promover y concretar la operación.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="como-funciona">
+      <div class="section-inner">
+        <p class="section-eyebrow">CÓMO FUNCIONA</p>
+        <h2 class="section-title">Primero conoces la propuesta.<br />Después decides.</h2>
+        <div class="steps-grid">
+          <article><span>01</span><h3>Comparte tu publicación</h3><p>Envíanos tus datos y la información básica del auto que ya estás vendiendo.</p></article>
+          <article><span>02</span><h3>Revisamos el vehículo</h3><p>Validamos la unidad, su documentación, condición y valor libro.</p></article>
+          <article><span>03</span><h3>Recibe una propuesta</h3><p>Conoces el monto del adelanto y las condiciones por escrito antes de aceptar.</p></article>
+          <article><span>04</span><h3>Obtén el adelanto</h3><p>Si aceptas y se formaliza la operación, recibes el monto acordado.</p></article>
+          <article><span>05</span><h3>Vendemos contigo</h3><p>Swip te acompaña en la promoción y el cierre con un comprador final.</p></article>
+          <article><span>06</span><h3>Se liquida la operación</h3><p>Cuando el auto se vende, la operación se liquida conforme al contrato.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="perfil">
+      <div class="section-inner profile-wrap">
+        <div>
+          <p class="section-eyebrow">PERFIL DEL PILOTO</p>
+          <h2 class="section-title">¿Qué autos estamos evaluando?</h2>
+          <p class="section-lead">Buscamos operaciones con una ruta razonable de venta, documentación verificable y propietarios que ya tomaron la decisión de vender.</p>
+        </div>
+        <div class="criteria-grid">
+          <article><span>UBICACIÓN</span><h3>CDMX y Estado de México</h3><p>La evaluación inicial se concentra en estas zonas.</p></article>
+          <article><span>ESTADO DE VENTA</span><h3>Ya está publicado</h3><p>El vehículo debe encontrarse actualmente en proceso de venta.</p></article>
+          <article><span>PERFIL</span><h3>Reciente y vendible</h3><p>Valor medio o alto, kilometraje razonable y condición comercial.</p></article>
+          <article><span>EXPEDIENTE</span><h3>Documentación completa</h3><p>Propiedad y documentos sujetos a validación antes de cualquier propuesta.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="evaluation-section" id="evaluacion">
+      <div class="evaluation-intro">
+        <p class="section-eyebrow">EVALUACIÓN INICIAL</p>
+        <h2>Cuéntanos qué auto estás vendiendo.</h2>
+        <p>
+          Completa los datos esenciales. Al continuar abriremos WhatsApp con tu
+          información para que un asesor revise si el vehículo puede entrar al piloto.
+        </p>
+        <ul>
+          <li>La evaluación inicial no tiene compromiso</li>
+          <li>No necesitas entregar el vehículo para solicitar información</li>
+          <li>Una solicitud no garantiza un adelanto</li>
+        </ul>
+      </div>
+
+      <form class="sale-form" id="sale-evaluation-form">
+        <label>Nombre<input name="nombre" type="text" autocomplete="name" required /></label>
+        <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required /></label>
+        <label class="field-wide">Correo<input name="correo" type="email" autocomplete="email" required /></label>
+        <label>Marca y modelo<input name="vehiculo" type="text" placeholder="Ej. BMW X5" required /></label>
+        <label>Año<input name="anio" type="number" min="1990" max="2027" inputmode="numeric" required /></label>
+        <label>Kilometraje<input name="kilometraje" type="text" inputmode="numeric" placeholder="Ej. 45,000 km" required /></label>
+        <label>Precio publicado<input name="precio" type="text" inputmode="numeric" placeholder="Ej. $850,000 MXN" required /></label>
+        <label class="field-wide">Enlace de la publicación<input name="publicacion" type="url" placeholder="https://..." required /></label>
+        <label class="field-wide">Ciudad o municipio<input name="ciudad" type="text" autocomplete="address-level2" placeholder="Ej. Miguel Hidalgo, CDMX" required /></label>
+        <label class="consent field-wide">
+          <input name="privacidad" type="checkbox" required />
+          <span>Autorizo el contacto para evaluar mi solicitud y confirmo haber leído el <a href="/aviso-de-privacidad/" target="_blank">aviso de privacidad</a>.</span>
+        </label>
+        <button type="submit" class="form-submit">Enviar datos por WhatsApp →</button>
+        <p class="form-disclaimer field-wide">Swip nunca compra tu vehículo. El monto y las condiciones sólo se determinan después de revisar la unidad y su expediente.</p>
+      </form>
+    </section>
+
+    <section class="content-section" id="preguntas">
+      <div class="section-inner faq-wrap">
+        <div>
+          <p class="section-eyebrow">PREGUNTAS FRECUENTES</p>
+          <h2 class="section-title">Lo importante, antes de avanzar.</h2>
+        </div>
+        <div class="faq-list">
+          {faqs.map((faq) => (
+            <details>
+              <summary>{faq.q}</summary>
+              <p>{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <p class="section-eyebrow">PROGRAMA PILOTO</p>
+      <h2>Vende con menos presión.</h2>
+      <p>Comparte la publicación de tu auto. Te diremos si vale la pena avanzar a una revisión.</p>
+      <a href="#evaluacion" class="btn-primary" data-cta="sale_final_form">Conocer si mi auto aplica</a>
+      <a href={WHATSAPP} target="_blank" rel="noopener" class="text-link" data-preserve-message data-cta="sale_final_whatsapp">Prefiero hablar por WhatsApp →</a>
+    </section>
+  </main>
+  <Footer context="saleAdvance" />
+
+  <script define:vars={{ WHATSAPP_NUMBER }}>
+    const form = document.getElementById('sale-evaluation-form');
+
+    document.querySelectorAll('[data-cta]').forEach((element) => {
+      element.addEventListener('click', () => {
+        window.gtag?.('event', 'sale_advance_landing_cta', {
+          cta: element.getAttribute('data-cta'),
+        });
+      });
+    });
+
+    form?.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const message = [
+        'Hola, quiero saber si mi auto aplica para un adelanto mientras se vende.',
+        '',
+        'Origen: landing adelanto de venta',
+        `Nombre: ${data.get('nombre')}`,
+        `Teléfono: ${data.get('telefono')}`,
+        `Correo: ${data.get('correo')}`,
+        `Vehículo: ${data.get('vehiculo')}`,
+        `Año: ${data.get('anio')}`,
+        `Kilometraje: ${data.get('kilometraje')}`,
+        `Precio publicado: ${data.get('precio')}`,
+        `Publicación: ${data.get('publicacion')}`,
+        `Ciudad o municipio: ${data.get('ciudad')}`,
+        '',
+        'Entiendo que Swip no compra mi vehículo y que la propuesta está sujeta a evaluación.',
+      ].join('\n');
+
+      window.gtag?.('event', 'sale_advance_evaluation_submitted', {
+        vehicle_year: data.get('anio'),
+        city: data.get('ciudad'),
+      });
+
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+    });
+  </script>
+</Base>
+
+<style>
+  main { padding-top: 69px; }
+  #como-funciona, #perfil, #evaluacion, #preguntas { scroll-margin-top: 72px; }
+  :global(html), :global(body) { overflow-x: hidden; }
+
+  .sale-hero { position: relative; min-height: 680px; overflow: hidden; border-bottom: 1px solid var(--line); background: #070707; }
+  .sale-hero::after { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(4,4,4,.99) 0%, rgba(4,4,4,.92) 43%, rgba(4,4,4,.42) 70%, rgba(4,4,4,.12) 100%); }
+  .sale-hero__background { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+  .sale-hero__copy { position: relative; z-index: 2; max-width: 1280px; min-height: 680px; margin: 0 auto; padding: 88px 64px 76px; display: flex; flex-direction: column; justify-content: center; }
+
+  .eyebrow, .section-eyebrow { font-size: 9px; letter-spacing: .4em; color: rgba(168,168,168,.42); text-transform: uppercase; }
+  .eyebrow { margin-bottom: 28px; }
+  .sale-hero h1 { max-width: 780px; font-size: clamp(50px, 6.2vw, 94px); font-weight: 300; letter-spacing: -.045em; line-height: .94; color: var(--white); }
+  .hero-body { max-width: 640px; margin-top: 30px; font-size: 16px; line-height: 1.82; color: rgba(210,210,210,.78); }
+  .ownership-note { max-width: 640px; margin-top: 18px; padding-left: 16px; border-left: 2px solid rgba(1,254,74,.55); font-size: 14px; line-height: 1.65; color: rgba(255,255,255,.82); }
+  .hero-actions { display: flex; align-items: center; gap: 18px; margin-top: 34px; }
+  .pilot-note { max-width: 610px; margin-top: 18px; font-size: 11px; line-height: 1.7; color: rgba(168,168,168,.48); }
+
+  .btn-primary, .form-submit { min-height: 52px; padding: 16px 38px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.35); background: none; color: var(--white); font: inherit; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: all .2s; }
+  .btn-primary:hover, .form-submit:hover { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.62); }
+  .btn-ghost, .text-link { color: rgba(168,168,168,.62); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; transition: color .2s; }
+  .btn-ghost:hover, .text-link:hover { color: var(--white); }
+
+  .signal-bar { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--line); }
+  .signal-bar div { min-height: 104px; padding: 24px 28px; border-right: 1px solid var(--line); }
+  .signal-bar div:last-child { border-right: 0; }
+  .signal-bar span, .steps-grid span, .criteria-grid span { font-size: 8px; letter-spacing: .28em; color: rgba(1,254,74,.5); }
+  .signal-bar p { margin-top: 16px; font-size: 12px; line-height: 1.55; color: rgba(168,168,168,.64); }
+
+  .content-section { border-bottom: 1px solid var(--line); }
+  .section-inner { max-width: 1280px; margin: 0 auto; padding: 104px 64px; }
+  .two-col, .faq-wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 100px; }
+  .section-eyebrow { margin-bottom: 24px; }
+  .section-inner h2, .evaluation-intro h2, .final-cta h2 { font-size: clamp(38px, 4.8vw, 68px); font-weight: 300; letter-spacing: -.035em; line-height: 1; color: var(--white); }
+  .section-copy p, .section-lead { font-size: 16px; line-height: 1.9; color: rgba(168,168,168,.72); margin-bottom: 22px; }
+  .section-lead { max-width: 720px; margin-top: 26px; }
+
+  .steps-grid { margin-top: 50px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .steps-grid article, .criteria-grid article { min-height: 245px; padding: 32px; background: #0a0a0a; }
+  .steps-grid h3, .criteria-grid h3 { margin-top: 26px; font-size: 22px; font-weight: 400; color: var(--white); }
+  .steps-grid p, .criteria-grid p { margin-top: 16px; font-size: 13px; line-height: 1.75; color: rgba(168,168,168,.6); }
+
+  .profile-wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 80px; }
+  .criteria-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .criteria-grid article { min-height: 220px; }
+
+  .evaluation-section { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: .78fr 1.22fr; border-left: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .evaluation-intro { padding: 88px 58px; border-right: 1px solid var(--line); }
+  .evaluation-intro > p:not(.section-eyebrow) { margin-top: 26px; font-size: 14px; line-height: 1.8; color: rgba(168,168,168,.66); }
+  .evaluation-intro ul { margin: 28px 0 0 18px; font-size: 12px; line-height: 2; color: rgba(168,168,168,.52); }
+  .sale-form { padding: 76px 54px; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .sale-form label { display: flex; flex-direction: column; gap: 10px; font-size: 9px; letter-spacing: .26em; color: rgba(168,168,168,.52); text-transform: uppercase; }
+  .sale-form input { width: 100%; min-height: 50px; padding: 12px 14px; border: 1px solid rgba(255,255,255,.12); border-radius: 0; background: #0a0a0a; color: var(--white); font: inherit; font-size: 14px; letter-spacing: normal; text-transform: none; outline: none; }
+  .sale-form input:focus { border-color: rgba(1,254,74,.54); }
+  .field-wide { grid-column: 1 / -1; }
+  .sale-form .consent { display: grid; grid-template-columns: 18px 1fr; align-items: start; gap: 12px; letter-spacing: normal; text-transform: none; font-size: 12px; line-height: 1.6; }
+  .sale-form .consent input { min-height: 0; width: 16px; height: 16px; margin-top: 2px; accent-color: var(--green); }
+  .sale-form .consent a { color: var(--white); text-underline-offset: 3px; }
+  .form-submit { grid-column: 1 / -1; width: 100%; }
+  .form-disclaimer { font-size: 11px; line-height: 1.65; color: rgba(168,168,168,.4); }
+
+  .faq-list details { border-top: 1px solid var(--line); padding: 24px 0; }
+  .faq-list details:last-child { border-bottom: 1px solid var(--line); }
+  .faq-list summary { cursor: pointer; list-style: none; font-size: 15px; color: rgba(255,255,255,.86); padding-right: 34px; position: relative; }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary::after { content: '+'; position: absolute; right: 4px; color: rgba(1,254,74,.56); }
+  .faq-list details[open] summary::after { content: '−'; }
+  .faq-list details p { margin-top: 16px; max-width: 650px; font-size: 13px; line-height: 1.8; color: rgba(168,168,168,.62); }
+
+  .final-cta { padding: 112px 24px; text-align: center; border-bottom: 1px solid var(--line); }
+  .final-cta h2 { max-width: 800px; margin: 0 auto; }
+  .final-cta > p:not(.section-eyebrow) { max-width: 580px; margin: 24px auto 34px; font-size: 15px; line-height: 1.8; color: rgba(168,168,168,.65); }
+  .final-cta .text-link { display: block; width: fit-content; margin: 24px auto 0; }
+
+  @media (max-width: 1000px) {
+    .signal-bar { grid-template-columns: 1fr 1fr; }
+    .signal-bar div:nth-child(2) { border-right: 0; }
+    .signal-bar div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    .two-col, .faq-wrap, .profile-wrap, .evaluation-section { grid-template-columns: 1fr; gap: 0; }
+    .evaluation-intro { border-right: 0; border-bottom: 1px solid var(--line); }
+  }
+
+  @media (max-width: 768px) {
+    main { padding-top: 61px; }
+    .sale-hero, .sale-hero__copy { min-height: 720px; }
+    .sale-hero::after { background: linear-gradient(180deg, rgba(4,4,4,.58) 0%, rgba(4,4,4,.86) 42%, rgba(4,4,4,.99) 100%); }
+    .sale-hero__background { object-position: 60% center; opacity: .72; }
+    .sale-hero__copy { justify-content: flex-end; padding: 88px 24px 54px; }
+    .sale-hero h1 { font-size: clamp(44px, 14vw, 66px); }
+    .hero-body { font-size: 15px; }
+    .hero-actions { align-items: stretch; flex-direction: column; }
+    .btn-primary { width: 100%; text-align: center; }
+    .btn-ghost { justify-content: center; padding: 12px; }
+    .section-inner { padding: 76px 24px; }
+    .steps-grid, .criteria-grid { grid-template-columns: 1fr; }
+    .steps-grid article, .criteria-grid article { min-height: auto; }
+    .evaluation-section { border-left: 0; border-right: 0; }
+    .evaluation-intro, .sale-form { padding: 64px 24px; }
+    .sale-form { grid-template-columns: 1fr; }
+    .field-wide { grid-column: auto; }
+  }
+
+  @media (max-width: 520px) {
+    .signal-bar { grid-template-columns: 1fr; }
+    .signal-bar div { border-right: 0; border-bottom: 1px solid var(--line); }
+    .signal-bar div:last-child { border-bottom: 0; }
+  }
+</style>

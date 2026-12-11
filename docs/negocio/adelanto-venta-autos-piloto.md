@@ -312,6 +312,17 @@ Hasta entonces, debe permanecer como piloto de tráfico dirigido.
 - landing ausente del sitemap XML;
 - una única fuente de descubrimiento interno: footer, por decisión del piloto.
 
+## Verificación en producción al 11 de diciembre de 2026
+
+Commit desplegado: `35e2d86` en `main`.
+
+- `https://swip.mx/adelanto-venta-auto/` responde 200;
+- mantiene `noindex, follow`;
+- no aparece en `sitemap-0.xml`;
+- `/cuanto-me-prestan-por-un-auto-blindado/` y `/como-se-valua-un-auto-blindado/`
+  redirigen (301) a su versión en `/blog/` y responden 200;
+- `/requisitos/` y la home responden 200.
+
 ## Historial de decisiones
 
 ### 2026-08-31
